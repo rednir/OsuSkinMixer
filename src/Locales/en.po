@@ -1,0 +1,1644 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "    Delete skin"
+msgstr "    Delete skin"
+
+msgid "This is a description."
+msgstr "This is a description."
+
+msgid "Couldn't find the one?"
+msgstr "Couldn't find the one?"
+
+msgid "  Get more skins"
+msgstr "  Get more skins"
+
+msgid "Delete 5 skins\n"
+msgstr "Delete 5 skins\n"
+
+msgid "5 minutes ago\n"
+msgstr "5 minutes ago\n"
+
+msgid "Undo"
+msgstr "Undo"
+
+msgid "Remove this combo colour"
+msgstr "Remove this combo colour"
+
+msgid "Override colours for SKIN NAME GOES HERE"
+msgstr "Override colours for SKIN NAME GOES HERE"
+
+msgid "Reset override"
+msgstr "Reset override"
+
+msgid "Reset combo colours"
+msgstr "Reset combo colours"
+
+msgid "Add combo colour"
+msgstr "Add combo colour"
+
+msgid "Done"
+msgstr "Done"
+
+msgid "Advanced options"
+msgstr "Advanced options"
+
+msgid "Don't modify cursortrail.png"
+msgstr "Don't modify cursortrail.png"
+
+msgid "Don't modify cursormiddle.png"
+msgstr "Don't modify cursormiddle.png"
+
+msgid "Saturation threshold"
+msgstr "Saturation threshold"
+
+msgid "Use a lower value if the cursor is not being recoloured (default 0.1)"
+msgstr "Use a lower value if the cursor is not being recoloured (default 0.1)"
+
+msgid "Override colour for SKIN NAME GOES HERE"
+msgstr "Override colour for SKIN NAME GOES HERE"
+
+msgid "This skin is hidden"
+msgstr "This skin is hidden"
+
+msgid "This preview may not accurately reflect in-game visuals."
+msgstr "This preview may not accurately reflect in-game visuals."
+
+msgid "Do you play lazer?"
+msgstr "Do you play lazer?"
+
+msgid "There's now an experimental version of osu! skin mixer available, with support for the lazer client."
+msgstr "There's now an experimental version of osu! skin mixer available, with support for the lazer client."
+
+msgid "Close"
+msgstr "Close"
+
+msgid "Learn more"
+msgstr "Learn more"
+
+msgid "Just a second..."
+msgstr "Just a second..."
+
+msgid "Loading description..."
+msgstr "Loading description..."
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "This is a popup"
+msgstr "This is a popup"
+
+msgid "Click OK to fix all your problems"
+msgstr "Click OK to fix all your problems"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Are you sure?"
+msgstr "Are you sure?"
+
+msgid "Your actions have consequences, be warned."
+msgstr "Your actions have consequences, be warned."
+
+msgid "Nah.."
+msgstr "Nah.."
+
+msgid "Yes!"
+msgstr "Yes!"
+
+msgid "Places to get skins"
+msgstr "Places to get skins"
+
+msgid "These are links to popular osu! skin websites of which the contents of are not affiliated or endorsed by osu! skin mixer nor by osu!, so use them at your own discretion and risk."
+msgstr "These are links to popular osu! skin websites of which the contents of are not affiliated or endorsed by osu! skin mixer nor by osu!, so use them at your own discretion and risk."
+
+msgid "osu! skinning forums"
+msgstr "osu! skinning forums"
+
+msgid "The official place to explore skins"
+msgstr "The official place to explore skins"
+
+msgid "The biggest osu! skins reddit community"
+msgstr "The biggest osu! skins reddit community"
+
+msgid "A modern and actively kept skin collection"
+msgstr "A modern and actively kept skin collection"
+
+msgid "Get top player skins"
+msgstr "Get top player skins"
+
+msgid "Skinship's compendium"
+msgstr "Skinship's compendium"
+
+msgid "An elegant way to browse completed skins"
+msgstr "An elegant way to browse completed skins"
+
+msgid "History"
+msgstr "History"
+
+msgid "Your recent operations this session lie here."
+msgstr "Your recent operations this session lie here."
+
+msgid "    Open in osu!"
+msgstr "    Open in osu!"
+
+msgid "    Open folder"
+msgstr "    Open folder"
+
+msgid "    Modify skin"
+msgstr "    Modify skin"
+
+msgid "    Hide from osu!"
+msgstr "    Hide from osu!"
+
+msgid "    Export as .osk"
+msgstr "    Export as .osk"
+
+msgid "    Rename"
+msgstr "    Rename"
+
+msgid "    Duplicate"
+msgstr "    Duplicate"
+
+msgid "    Delete"
+msgstr "    Delete"
+
+msgid "Delete this skin?"
+msgstr "Delete this skin?"
+
+msgid "The skin will be deleted permanently after osu! skin mixer closes."
+msgstr "The skin will be deleted permanently after osu! skin mixer closes."
+
+msgid "Resolve skin conflict"
+msgstr "Resolve skin conflict"
+
+msgid "A skin and a hidden skin both share the same name. You must resolve this conflict by either renaming or deleting one skin, then press the \"Done\" button."
+msgstr "A skin and a hidden skin both share the same name. You must resolve this conflict by either renaming or deleting one skin, then press the \"Done\" button."
+
+msgid "Conflict not resolved"
+msgstr "Conflict not resolved"
+
+msgid "You need to delete or rename one of the skins before you can continue."
+msgstr "You need to delete or rename one of the skins before you can continue."
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Install latest update"
+msgstr "Install latest update"
+
+msgid "Automatically download updates"
+msgstr "Automatically download updates"
+
+msgid "Use compact skin selector"
+msgstr "Use compact skin selector"
+
+msgid "Notify on change to skins folder"
+msgstr "Notify on change to skins folder"
+
+msgid "Disable HiDPI scaling"
+msgstr "Disable HiDPI scaling"
+
+msgid "Volume"
+msgstr "Volume"
+
+msgid "Change osu! folder location"
+msgstr "Change osu! folder location"
+
+msgid "Donate or send feedback"
+msgstr "Donate or send feedback"
+
+msgid "Open user data folder"
+msgstr "Open user data folder"
+
+msgid "Downloading latest update"
+msgstr "Downloading latest update"
+
+msgid "This may take a while depending on your internet speeds."
+msgstr "This may take a while depending on your internet speeds."
+
+msgid "Open a Directory"
+msgstr "Open a Directory"
+
+msgid "Set your osu! folder"
+msgstr "Set your osu! folder"
+
+msgid "Please set the path to your osu! folder.\nIf the below already looks correct, you're good to go!"
+msgstr "Please set the path to your osu! folder.\nIf the below already looks correct, you're good to go!"
+
+msgid "Click the folder to browse"
+msgstr "Click the folder to browse"
+
+msgid "  Browse"
+msgstr "  Browse"
+
+msgid "Name your skin"
+msgstr "Name your skin"
+
+msgid "Confirm"
+msgstr "Confirm"
+
+msgid "Search for a skin"
+msgstr "Search for a skin"
+
+msgid "Preview audio"
+msgstr "Preview audio"
+
+msgid "Unknown author"
+msgstr "Unknown author"
+
+msgid "The skin was deleted."
+msgstr "The skin was deleted."
+
+msgid "  Undo"
+msgstr "  Undo"
+
+msgid "Open in osu!"
+msgstr "Open in osu!"
+
+msgid "Modify skin"
+msgstr "Modify skin"
+
+msgid "Open folder"
+msgstr "Open folder"
+
+msgid "Skins credited:"
+msgstr "Skins credited:"
+
+msgid "Last modified: 1st January 2023"
+msgstr "Last modified: 1st January 2023"
+
+msgid "Credited elements for this skin:"
+msgstr "Credited elements for this skin:"
+
+msgid "osu! skin mixer automatically generates these credits when you create a skin with it."
+msgstr "osu! skin mixer automatically generates these credits when you create a skin with it."
+
+msgid "Skin option:"
+msgstr "Skin option:"
+
+msgid "Default skin"
+msgstr "Default skin"
+
+msgid "Choose skin elements"
+msgstr "Choose skin elements"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Author"
+msgstr "Author"
+
+msgid "Last modified"
+msgstr "Last modified"
+
+msgid "Hidden first"
+msgstr "Hidden first"
+
+msgid "Selected first"
+msgstr "Selected first"
+
+msgid "Hold on..."
+msgstr "Hold on..."
+
+msgid "We're making some final touches.\nOnce we're done, we'll close osu! skin mixer for you.\n"
+msgstr "We're making some final touches.\nOnce we're done, we'll close osu! skin mixer for you.\n"
+
+msgid "Close anyway"
+msgstr "Close anyway"
+
+msgid "Running auto-updater..."
+msgstr "Running auto-updater..."
+
+msgid "osu! skin mixer is already running!\nWaiting for other instances to close..."
+msgstr "osu! skin mixer is already running!\nWaiting for other instances to close..."
+
+msgid "Something went wrong"
+msgstr "Something went wrong"
+
+msgid "We failed to start osu! skin mixer. Please report this error."
+msgstr "We failed to start osu! skin mixer. Please report this error."
+
+msgid "Update canceled "
+msgstr "Update canceled "
+
+msgid "If you want to disable auto-updating, you can do so in the settings menu.\n\nOr if the update failed due to an error, please report the issue."
+msgstr "If you want to disable auto-updating, you can do so in the settings menu.\n\nOr if the update failed due to an error, please report the issue."
+
+msgid "Updates available"
+msgstr "Updates available"
+
+msgid "To ensure you have the latest fixes and features, install the latest osu! skin mixer."
+msgstr "To ensure you have the latest fixes and features, install the latest osu! skin mixer."
+
+msgid "Remind me later"
+msgstr "Remind me later"
+
+msgid "Install"
+msgstr "Install"
+
+msgid "Filter skins"
+msgstr "Filter skins"
+
+msgid "Create a skin mix!"
+msgstr "Create a skin mix!"
+
+msgid "Use elements from existing skins to make a new skin"
+msgstr "Use elements from existing skins to make a new skin"
+
+msgid "Modify a skin"
+msgstr "Modify a skin"
+
+msgid "•  Swap out elements\n•  Make circles insta-fade\n•  Add smooth cursor trails"
+msgstr "•  Swap out elements\n•  Make circles insta-fade\n•  Add smooth cursor trails"
+
+msgid "Manage your skins"
+msgstr "Manage your skins"
+
+msgid "•  See your installed skins\n•  Hide skins from osu!\n•  Duplicate, delete and export skins"
+msgstr "•  See your installed skins\n•  Hide skins from osu!\n•  Duplicate, delete and export skins"
+
+msgid "View beatmap skins"
+msgstr "View beatmap skins"
+
+msgid "Export hitsounds and other skin elements\nfrom your beatmaps"
+msgstr "Export hitsounds and other skin elements\nfrom your beatmaps"
+
+msgid "  Get skins"
+msgstr "  Get skins"
+
+msgid "I'm feeling lucky"
+msgstr "I'm feeling lucky"
+
+msgid "Developed by rednir\nNot affiliated with the creators of osu!"
+msgstr "Developed by rednir\nNot affiliated with the creators of osu!"
+
+msgid "Thanks for using osu! skin mixer! If I have saved you some time, and you are feeling generous, please consider donating!"
+msgstr "Thanks for using osu! skin mixer! If I have saved you some time, and you are feeling generous, please consider donating!"
+
+msgid " I'm interested"
+msgstr " I'm interested"
+
+msgid "Don't ask again"
+msgstr "Don't ask again"
+
+msgid "Select all visible"
+msgstr "Select all visible"
+
+msgid "Deselect all visible"
+msgstr "Deselect all visible"
+
+msgid "Manage selected skin(s)"
+msgstr "Manage selected skin(s)"
+
+msgid "Really delete?"
+msgstr "Really delete?"
+
+msgid "The skin(s) will be deleted permanently after osu! skin mixer closes."
+msgstr "The skin(s) will be deleted permanently after osu! skin mixer closes."
+
+msgid "Randomise"
+msgstr "Randomise"
+
+msgid "Create skin"
+msgstr "Create skin"
+
+msgid "Creating skin..."
+msgstr "Creating skin..."
+
+msgid "Modify skin elements"
+msgstr "Modify skin elements"
+
+msgid "Use the default skin for this element"
+msgstr "Use the default skin for this element"
+
+msgid "Blank"
+msgstr "Blank"
+
+msgid "Use a blank image for this element if possible"
+msgstr "Use a blank image for this element if possible"
+
+msgid "Modify combo colours"
+msgstr "Modify combo colours"
+
+msgid "Pick combo colours using a colour picker"
+msgstr "Pick combo colours using a colour picker"
+
+msgid "Modify cursor colour"
+msgstr "Modify cursor colour"
+
+msgid "Change the colour of your cursor"
+msgstr "Change the colour of your cursor"
+
+msgid "Experimental modifications"
+msgstr "Experimental modifications"
+
+msgid "Your mileage may vary!"
+msgstr "Your mileage may vary!"
+
+msgid "Instafade hitcircles"
+msgstr "Instafade hitcircles"
+
+msgid "Smooth cursor trail"
+msgstr "Smooth cursor trail"
+
+msgid "Remove interface animations"
+msgstr "Remove interface animations"
+
+msgid "Please note, instafade hitcircles can only have one combo colour. The skin's Combo1 will be used."
+msgstr "Please note, instafade hitcircles can only have one combo colour. The skin's Combo1 will be used."
+
+msgid "Apply changes"
+msgstr "Apply changes"
+
+msgid "Modifying..."
+msgstr "Modifying..."
+
+msgid "Choose one or more skins to modify"
+msgstr "Choose one or more skins to modify"
+
+msgid "You can choose one skin or several skins!"
+msgstr "You can choose one skin or several skins!"
+
+msgid "Make a copy of the skins first  "
+msgstr "Make a copy of the skins first  "
+
+msgid "Continue"
+msgstr "Continue"
+
+msgid "Interface"
+msgstr "Interface"
+
+msgid "Main menu"
+msgstr "Main menu"
+
+msgid "Welcome text (req. supporter)"
+msgstr "Welcome text (req. supporter)"
+
+msgid "Background image (req. supporter)"
+msgstr "Background image (req. supporter)"
+
+msgid "Snow"
+msgstr "Snow"
+
+msgid "[skin.ini] MenuGlow"
+msgstr "[skin.ini] MenuGlow"
+
+msgid "Song select"
+msgstr "Song select"
+
+msgid "Ranking icons"
+msgstr "Ranking icons"
+
+msgid "D rank"
+msgstr "D rank"
+
+msgid "C rank"
+msgstr "C rank"
+
+msgid "B rank"
+msgstr "B rank"
+
+msgid "A rank"
+msgstr "A rank"
+
+msgid "S rank"
+msgstr "S rank"
+
+msgid "S rank (hidden)"
+msgstr "S rank (hidden)"
+
+msgid "SS rank"
+msgstr "SS rank"
+
+msgid "SS rank (hidden)"
+msgstr "SS rank (hidden)"
+
+msgid "Button"
+msgstr "Button"
+
+msgid "button-left.png"
+msgstr "button-left.png"
+
+msgid "button-middle.png"
+msgstr "button-middle.png"
+
+msgid "button-right.png"
+msgstr "button-right.png"
+
+msgid "Bottom bar buttons"
+msgstr "Bottom bar buttons"
+
+msgid "selection-mode*.png"
+msgstr "selection-mode*.png"
+
+msgid "selection-mods*.png"
+msgstr "selection-mods*.png"
+
+msgid "selection-options*.png"
+msgstr "selection-options*.png"
+
+msgid "selection-random*.png"
+msgstr "selection-random*.png"
+
+msgid "Gamemode icons (background)"
+msgstr "Gamemode icons (background)"
+
+msgid "mode-osu.png"
+msgstr "mode-osu.png"
+
+msgid "mode-taiko.png"
+msgstr "mode-taiko.png"
+
+msgid "mode-fruits.png"
+msgstr "mode-fruits.png"
+
+msgid "mode-mania.png"
+msgstr "mode-mania.png"
+
+msgid "Gamemode icons (selection menu)"
+msgstr "Gamemode icons (selection menu)"
+
+msgid "mode-osu-med.png"
+msgstr "mode-osu-med.png"
+
+msgid "mode-taiko-med.png"
+msgstr "mode-taiko-med.png"
+
+msgid "mode-fruits-med.png"
+msgstr "mode-fruits-med.png"
+
+msgid "mode-mania-med.png"
+msgstr "mode-mania-med.png"
+
+msgid "Gamemode icons (bottom bar)"
+msgstr "Gamemode icons (bottom bar)"
+
+msgid "mode-osu-small.png"
+msgstr "mode-osu-small.png"
+
+msgid "mode-taiko-small.png"
+msgstr "mode-taiko-small.png"
+
+msgid "mode-fruits-small.png"
+msgstr "mode-fruits-small.png"
+
+msgid "mode-mania-small.png"
+msgstr "mode-mania-small.png"
+
+msgid "Back button"
+msgstr "Back button"
+
+msgid "Beatmap/scoreboard item"
+msgstr "Beatmap/scoreboard item"
+
+msgid "Offset wizard tick"
+msgstr "Offset wizard tick"
+
+msgid "Tab"
+msgstr "Tab"
+
+msgid "Difficulty star"
+msgstr "Difficulty star"
+
+msgid "songselect-bottom.png"
+msgstr "songselect-bottom.png"
+
+msgid "songselect-top.png"
+msgstr "songselect-top.png"
+
+msgid "[skin.ini] SongSelectActiveText"
+msgstr "[skin.ini] SongSelectActiveText"
+
+msgid "[skin.ini] SongSelectInactiveText"
+msgstr "[skin.ini] SongSelectInactiveText"
+
+msgid "Mod icons"
+msgstr "Mod icons"
+
+msgid "Autoplay"
+msgstr "Autoplay"
+
+msgid "Cinema"
+msgstr "Cinema"
+
+msgid "Double Time"
+msgstr "Double Time"
+
+msgid "Easy"
+msgstr "Easy"
+
+msgid "Fade-in"
+msgstr "Fade-in"
+
+msgid "Flashlight"
+msgstr "Flashlight"
+
+msgid "Half Time"
+msgstr "Half Time"
+
+msgid "Hard Rock"
+msgstr "Hard Rock"
+
+msgid "Hidden"
+msgstr "Hidden"
+
+msgid "Co-op"
+msgstr "Co-op"
+
+msgid "Mirror"
+msgstr "Mirror"
+
+msgid "Nightcore"
+msgstr "Nightcore"
+
+msgid "No Fail"
+msgstr "No Fail"
+
+msgid "Perfect"
+msgstr "Perfect"
+
+msgid "Random"
+msgstr "Random"
+
+msgid "Relax"
+msgstr "Relax"
+
+msgid "Autopilot"
+msgstr "Autopilot"
+
+msgid "ScoreV2"
+msgstr "ScoreV2"
+
+msgid "Spun Out"
+msgstr "Spun Out"
+
+msgid "Sudden Death"
+msgstr "Sudden Death"
+
+msgid "Target Practice"
+msgstr "Target Practice"
+
+msgid "Touch Device"
+msgstr "Touch Device"
+
+msgid "Results screen"
+msgstr "Results screen"
+
+msgid "Ranking panel"
+msgstr "Ranking panel"
+
+msgid "Ranking title"
+msgstr "Ranking title"
+
+msgid "Accuracy title"
+msgstr "Accuracy title"
+
+msgid "Max combo title"
+msgstr "Max combo title"
+
+msgid "Peformance graph"
+msgstr "Peformance graph"
+
+msgid "Perfect combo text"
+msgstr "Perfect combo text"
+
+msgid "Retry button"
+msgstr "Retry button"
+
+msgid "Watch replay button"
+msgstr "Watch replay button"
+
+msgid "Multi winner"
+msgstr "Multi winner"
+
+msgid "Pause/Fail screen"
+msgstr "Pause/Fail screen"
+
+msgid "Pause overlay"
+msgstr "Pause overlay"
+
+msgid "Fail background"
+msgstr "Fail background"
+
+msgid "Continue button"
+msgstr "Continue button"
+
+msgid "Selection arrow"
+msgstr "Selection arrow"
+
+msgid "In-game"
+msgstr "In-game"
+
+msgid "Health bar"
+msgstr "Health bar"
+
+msgid "Background"
+msgstr "Background"
+
+msgid "Fill"
+msgstr "Fill"
+
+msgid "Passing zone marker"
+msgstr "Passing zone marker"
+
+msgid "Warning zone marker"
+msgstr "Warning zone marker"
+
+msgid "Critical zone marker"
+msgstr "Critical zone marker"
+
+msgid "Marker (override)"
+msgstr "Marker (override)"
+
+msgid "Countdown"
+msgstr "Countdown"
+
+msgid "Fonts"
+msgstr "Fonts"
+
+msgid "Score entry"
+msgstr "Score entry"
+
+msgid "Score/accuracy/combo"
+msgstr "Score/accuracy/combo"
+
+msgid "[skin.ini] ScorePrefix"
+msgstr "[skin.ini] ScorePrefix"
+
+msgid "[skin.ini] ScoreOverlap"
+msgstr "[skin.ini] ScoreOverlap"
+
+msgid "[skin.ini] ComboPrefix"
+msgstr "[skin.ini] ComboPrefix"
+
+msgid "[skin.ini] ComboOverlap"
+msgstr "[skin.ini] ComboOverlap"
+
+msgid "Key overlay"
+msgstr "Key overlay"
+
+msgid "Key"
+msgstr "Key"
+
+msgid "[skin.ini] InputOverlayText"
+msgstr "[skin.ini] InputOverlayText"
+
+msgid "Skip button"
+msgstr "Skip button"
+
+msgid "Section pass"
+msgstr "Section pass"
+
+msgid "Section fail"
+msgstr "Section fail"
+
+msgid "Warning/selection arrows"
+msgstr "Warning/selection arrows"
+
+msgid "Warning arrows"
+msgstr "Warning arrows"
+
+msgid "Unranked text"
+msgstr "Unranked text"
+
+msgid "Masking border"
+msgstr "Masking border"
+
+msgid "Spinner RPM"
+msgstr "Spinner RPM"
+
+msgid "[skin.ini] ComboBurstRandom"
+msgstr "[skin.ini] ComboBurstRandom"
+
+msgid "Gameplay"
+msgstr "Gameplay"
+
+msgid "Hitcircles"
+msgstr "Hitcircles"
+
+msgid "Approach circle"
+msgstr "Approach circle"
+
+msgid "Numbers"
+msgstr "Numbers"
+
+msgid "Hitcircle"
+msgstr "Hitcircle"
+
+msgid "Hitcircle overlay"
+msgstr "Hitcircle overlay"
+
+msgid "Editor selection"
+msgstr "Editor selection"
+
+msgid "Target practice hitcircle"
+msgstr "Target practice hitcircle"
+
+msgid "[skin.ini] HitCircleOverlayAboveNumber"
+msgstr "[skin.ini] HitCircleOverlayAboveNumber"
+
+msgid "[skin.ini] HitCirclePrefix"
+msgstr "[skin.ini] HitCirclePrefix"
+
+msgid "[skin.ini] HitCircleOverlap"
+msgstr "[skin.ini] HitCircleOverlap"
+
+msgid "Sliders"
+msgstr "Sliders"
+
+msgid "Slider ball"
+msgstr "Slider ball"
+
+msgid "Slider end circle"
+msgstr "Slider end circle"
+
+msgid "Slider follow circle"
+msgstr "Slider follow circle"
+
+msgid "Slider tick"
+msgstr "Slider tick"
+
+msgid "Slider start circle"
+msgstr "Slider start circle"
+
+msgid "Reverse arrow"
+msgstr "Reverse arrow"
+
+msgid "Legacy slider point"
+msgstr "Legacy slider point"
+
+msgid "[skin.ini] AllowSliderBallTint"
+msgstr "[skin.ini] AllowSliderBallTint"
+
+msgid "[skin.ini] SliderBallFlip"
+msgstr "[skin.ini] SliderBallFlip"
+
+msgid "[skin.ini] SliderBall"
+msgstr "[skin.ini] SliderBall"
+
+msgid "[skin.ini] SliderBorder"
+msgstr "[skin.ini] SliderBorder"
+
+msgid "[skin.ini] SliderTrackOverride"
+msgstr "[skin.ini] SliderTrackOverride"
+
+msgid "Combo Colours"
+msgstr "Combo Colours"
+
+msgid "[skin.ini] Combo1"
+msgstr "[skin.ini] Combo1"
+
+msgid "[skin.ini] Combo2"
+msgstr "[skin.ini] Combo2"
+
+msgid "[skin.ini] Combo3"
+msgstr "[skin.ini] Combo3"
+
+msgid "[skin.ini] Combo4"
+msgstr "[skin.ini] Combo4"
+
+msgid "[skin.ini] Combo5"
+msgstr "[skin.ini] Combo5"
+
+msgid "[skin.ini] Combo6"
+msgstr "[skin.ini] Combo6"
+
+msgid "[skin.ini] Combo7"
+msgstr "[skin.ini] Combo7"
+
+msgid "[skin.ini] Combo8"
+msgstr "[skin.ini] Combo8"
+
+msgid "Spinners"
+msgstr "Spinners"
+
+msgid "spinner-approachcircle.png"
+msgstr "spinner-approachcircle.png"
+
+msgid "spinner-background.png"
+msgstr "spinner-background.png"
+
+msgid "spinner-bottom.png"
+msgstr "spinner-bottom.png"
+
+msgid "spinner-circle.png"
+msgstr "spinner-circle.png"
+
+msgid "spinner-clear.png"
+msgstr "spinner-clear.png"
+
+msgid "spinner-glow.png"
+msgstr "spinner-glow.png"
+
+msgid "spinner-metre.png"
+msgstr "spinner-metre.png"
+
+msgid "spinner-middle.png"
+msgstr "spinner-middle.png"
+
+msgid "spinner-middle2.png"
+msgstr "spinner-middle2.png"
+
+msgid "spinner-osu.png"
+msgstr "spinner-osu.png"
+
+msgid "spinner-spin.png"
+msgstr "spinner-spin.png"
+
+msgid "spinner-top.png"
+msgstr "spinner-top.png"
+
+msgid "[skin.ini] SpinnerFadePlayfield"
+msgstr "[skin.ini] SpinnerFadePlayfield"
+
+msgid "[skin.ini] SpinnerNoBlink"
+msgstr "[skin.ini] SpinnerNoBlink"
+
+msgid "[skin.ini] SpinnerBackground"
+msgstr "[skin.ini] SpinnerBackground"
+
+msgid "[skin.ini] StarBreakAdditive"
+msgstr "[skin.ini] StarBreakAdditive"
+
+msgid "Hit judgements"
+msgstr "Hit judgements"
+
+msgid "Image"
+msgstr "Image"
+
+msgid "Particles"
+msgstr "Particles"
+
+msgid "Image (katsu)"
+msgstr "Image (katsu)"
+
+msgid "Image (geki)"
+msgstr "Image (geki)"
+
+msgid "Follow points"
+msgstr "Follow points"
+
+msgid "Combo burst"
+msgstr "Combo burst"
+
+msgid "Pippidon"
+msgstr "Pippidon"
+
+msgid "pippidonclear.png"
+msgstr "pippidonclear.png"
+
+msgid "pippidonfail.png"
+msgstr "pippidonfail.png"
+
+msgid "pippidonfailidle.png"
+msgstr "pippidonfailidle.png"
+
+msgid "pippidonfailkiai.png"
+msgstr "pippidonfailkiai.png"
+
+msgid "spinner-warning.png"
+msgstr "spinner-warning.png"
+
+msgid "taiko-bar-left.png"
+msgstr "taiko-bar-left.png"
+
+msgid "taiko-bar-right-glow.png"
+msgstr "taiko-bar-right-glow.png"
+
+msgid "taiko-bar-right.png"
+msgstr "taiko-bar-right.png"
+
+msgid "taiko-barline.png"
+msgstr "taiko-barline.png"
+
+msgid "taiko-drum-inner.png"
+msgstr "taiko-drum-inner.png"
+
+msgid "taiko-drum-outer.png"
+msgstr "taiko-drum-outer.png"
+
+msgid "taiko-flower-group.png"
+msgstr "taiko-flower-group.png"
+
+msgid "taiko-glow.png"
+msgstr "taiko-glow.png"
+
+msgid "taiko-roll-end.png"
+msgstr "taiko-roll-end.png"
+
+msgid "taiko-roll-middle.png"
+msgstr "taiko-roll-middle.png"
+
+msgid "taiko-slider-fail.png"
+msgstr "taiko-slider-fail.png"
+
+msgid "taiko-slider.png"
+msgstr "taiko-slider.png"
+
+msgid "taikobigcircle*.png"
+msgstr "taikobigcircle*.png"
+
+msgid "taikohitcircle*.png"
+msgstr "taikohitcircle*.png"
+
+msgid "comboburst-fruits.png"
+msgstr "comboburst-fruits.png"
+
+msgid "fruit-apple*.png"
+msgstr "fruit-apple*.png"
+
+msgid "fruit-bananas*.png"
+msgstr "fruit-bananas*.png"
+
+msgid "fruit-catcher-fail.png"
+msgstr "fruit-catcher-fail.png"
+
+msgid "fruit-catcher-idle.png"
+msgstr "fruit-catcher-idle.png"
+
+msgid "fruit-catcher-kiai.png"
+msgstr "fruit-catcher-kiai.png"
+
+msgid "fruit-drop*.png"
+msgstr "fruit-drop*.png"
+
+msgid "fruit-grapes*.png"
+msgstr "fruit-grapes*.png"
+
+msgid "fruit-orange*.png"
+msgstr "fruit-orange*.png"
+
+msgid "fruit-pear*.png"
+msgstr "fruit-pear*.png"
+
+msgid "fruit-ryuuta.png"
+msgstr "fruit-ryuuta.png"
+
+msgid "[skin.ini] HyperDash"
+msgstr "[skin.ini] HyperDash"
+
+msgid "[skin.ini] HyperDashFruit"
+msgstr "[skin.ini] HyperDashFruit"
+
+msgid "[skin.ini] HyperDashAfterImage"
+msgstr "[skin.ini] HyperDashAfterImage"
+
+msgid "comboburst-mania.png"
+msgstr "comboburst-mania.png"
+
+msgid "mania*.png"
+msgstr "mania*.png"
+
+msgid "lighting*.png"
+msgstr "lighting*.png"
+
+msgid "[skin.ini] Keys: 1"
+msgstr "[skin.ini] Keys: 1"
+
+msgid "[skin.ini] Keys: 2"
+msgstr "[skin.ini] Keys: 2"
+
+msgid "[skin.ini] Keys: 3"
+msgstr "[skin.ini] Keys: 3"
+
+msgid "[skin.ini] Keys: 4"
+msgstr "[skin.ini] Keys: 4"
+
+msgid "[skin.ini] Keys: 5"
+msgstr "[skin.ini] Keys: 5"
+
+msgid "[skin.ini] Keys: 6"
+msgstr "[skin.ini] Keys: 6"
+
+msgid "[skin.ini] Keys: 7"
+msgstr "[skin.ini] Keys: 7"
+
+msgid "[skin.ini] Keys: 8"
+msgstr "[skin.ini] Keys: 8"
+
+msgid "[skin.ini] Keys: 9"
+msgstr "[skin.ini] Keys: 9"
+
+msgid "[skin.ini] AnimationFramerate"
+msgstr "[skin.ini] AnimationFramerate"
+
+msgid "Cursor"
+msgstr "Cursor"
+
+msgid "Head"
+msgstr "Head"
+
+msgid "cursor.png"
+msgstr "cursor.png"
+
+msgid "[skin.ini] CursorCentre"
+msgstr "[skin.ini] CursorCentre"
+
+msgid "[skin.ini] CursorExpand"
+msgstr "[skin.ini] CursorExpand"
+
+msgid "[skin.ini] CursorRotate"
+msgstr "[skin.ini] CursorRotate"
+
+msgid "Trail"
+msgstr "Trail"
+
+msgid "cursortrail.png"
+msgstr "cursortrail.png"
+
+msgid "cursormiddle.png"
+msgstr "cursormiddle.png"
+
+msgid "star2.png"
+msgstr "star2.png"
+
+msgid "[skin.ini] CursorTrailRotate"
+msgstr "[skin.ini] CursorTrailRotate"
+
+msgid "cursor-smoke.png"
+msgstr "cursor-smoke.png"
+
+msgid "Hitsounds"
+msgstr "Hitsounds"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Clap"
+msgstr "Clap"
+
+msgid "Finish"
+msgstr "Finish"
+
+msgid "Whistle"
+msgstr "Whistle"
+
+msgid "Slider slide"
+msgstr "Slider slide"
+
+msgid "Slider whistle"
+msgstr "Slider whistle"
+
+msgid "Soft"
+msgstr "Soft"
+
+msgid "Drum"
+msgstr "Drum"
+
+msgid "Spinner"
+msgstr "Spinner"
+
+msgid "Bonus"
+msgstr "Bonus"
+
+msgid "Spin"
+msgstr "Spin"
+
+msgid "Nightcore beats"
+msgstr "Nightcore beats"
+
+msgid "Hat"
+msgstr "Hat"
+
+msgid "Kick"
+msgstr "Kick"
+
+msgid "osu!taiko specific"
+msgstr "osu!taiko specific"
+
+msgid "Combo break"
+msgstr "Combo break"
+
+msgid "[skin.ini] CustomComboBurstSounds"
+msgstr "[skin.ini] CustomComboBurstSounds"
+
+msgid "[skin.ini] LayeredHitSounds"
+msgstr "[skin.ini] LayeredHitSounds"
+
+msgid "[skin.ini] SpinnerFrequencyModulate"
+msgstr "[skin.ini] SpinnerFrequencyModulate"
+
+msgid "Menu Sounds"
+msgstr "Menu Sounds"
+
+msgid "Welcome to osu!"
+msgstr "Welcome to osu!"
+
+msgid "See ya next time!"
+msgstr "See ya next time!"
+
+msgid "Menu play button"
+msgstr "Menu play button"
+
+msgid "Menu solo button"
+msgstr "Menu solo button"
+
+msgid "Menu multi button"
+msgstr "Menu multi button"
+
+msgid "Menu charts button"
+msgstr "Menu charts button"
+
+msgid "Menu edit button"
+msgstr "Menu edit button"
+
+msgid "Menu options button"
+msgstr "Menu options button"
+
+msgid "Menu exit button"
+msgstr "Menu exit button"
+
+msgid "Menu osu!direct button"
+msgstr "Menu osu!direct button"
+
+msgid "Menu back button"
+msgstr "Menu back button"
+
+msgid "Applause"
+msgstr "Applause"
+
+msgid "Back button click"
+msgstr "Back button click"
+
+msgid "Back button hover"
+msgstr "Back button hover"
+
+msgid "Check off"
+msgstr "Check off"
+
+msgid "Check on"
+msgstr "Check on"
+
+msgid "Close tab"
+msgstr "Close tab"
+
+msgid "Short confirm"
+msgstr "Short confirm"
+
+msgid "Short hover"
+msgstr "Short hover"
+
+msgid "Menu cookie heartbeat"
+msgstr "Menu cookie heartbeat"
+
+msgid "Chat message send"
+msgstr "Chat message send"
+
+msgid "Text cursor move"
+msgstr "Text cursor move"
+
+msgid "Backspace"
+msgstr "Backspace"
+
+msgid "Typing sounds"
+msgstr "Typing sounds"
+
+msgid "Multiplayer"
+msgstr "Multiplayer"
+
+msgid "Menu back button (alt)"
+msgstr "Menu back button (alt)"
+
+msgid "Difficulty hover"
+msgstr "Difficulty hover"
+
+msgid "Scene switch"
+msgstr "Scene switch"
+
+msgid "Metronome"
+msgstr "Metronome"
+
+msgid "Multiplayer skip"
+msgstr "Multiplayer skip"
+
+msgid "Expand"
+msgstr "Expand"
+
+msgid "Difficulty select"
+msgstr "Difficulty select"
+
+msgid "Screenshot"
+msgstr "Screenshot"
+
+msgid "Slider bar"
+msgstr "Slider bar"
+
+msgid "Pause/fail screen"
+msgstr "Pause/fail screen"
+
+msgid "Fail sound"
+msgstr "Fail sound"
+
+msgid "Pause music"
+msgstr "Pause music"
+
+msgid "Button hover"
+msgstr "Button hover"
+
+msgid "Section pass/fail"
+msgstr "Section pass/fail"
+
+msgid "Language"
+msgstr "Language"
+
+msgid "Auto (System)"
+msgstr "Auto (System)"
+
+msgid "Changes will take effect after relaunching the app."
+msgstr "Changes will take effect after relaunching the app."
+
+msgid "Failed to change setting."
+msgstr "Failed to change setting."
+
+msgid "Failed to save settings file."
+msgstr "Failed to save settings file."
+
+msgid "The specified folder doesn't exist."
+msgstr "The specified folder doesn't exist."
+
+msgid "Make sure you're pointing to the osu! folder, not your skins folder."
+msgstr "Make sure you're pointing to the osu! folder, not your skins folder."
+
+msgid "This version of osu! skin mixer doesn't support osu!lazer.\n\nThere are now experimental versions of osu! skin mixer with lazer support.\n\nYou can find them on the GitHub Releases page at: https://github.com/{0}/releases"
+msgstr "This version of osu! skin mixer doesn't support osu!lazer.\n\nThere are now experimental versions of osu! skin mixer with lazer support.\n\nYou can find them on the GitHub Releases page at: https://github.com/{0}/releases"
+
+msgid "We couldn't find a 'Skins' folder in the specified folder, please make sure you're pointing to a valid osu! folder.\n\nIf you are struggling to find your osu! folder, open osu! and search for 'Open osu! folder' in the options menu."
+msgstr "We couldn't find a 'Skins' folder in the specified folder, please make sure you're pointing to a valid osu! folder.\n\nIf you are struggling to find your osu! folder, open osu! and search for 'Open osu! folder' in the options menu."
+
+msgid "Failed to find setup for {0}"
+msgstr "Failed to find setup for {0}"
+
+msgid "We tried to update osu! skin mixer, but what we downloaded seems corrupted.\n\nYou might have to download the update manually. Sorry!"
+msgstr "We tried to update osu! skin mixer, but what we downloaded seems corrupted.\n\nYou might have to download the update manually. Sorry!"
+
+msgid "{0}\n\nPlease report this error and attach logs."
+msgstr "{0}\n\nPlease report this error and attach logs."
+
+msgid "Something went wrong..."
+msgstr "Something went wrong..."
+
+msgid "Skin was created:"
+msgstr "Skin was created:"
+
+msgid "Skin was modified:"
+msgstr "Skin was modified:"
+
+msgid "Skin was deleted:"
+msgstr "Skin was deleted:"
+
+msgid "Logs were saved. Opening folder..."
+msgstr "Logs were saved. Opening folder..."
+
+msgid "Debug logging enabled.\nPress Ctrl+Shift+L again to save logs."
+msgstr "Debug logging enabled.\nPress Ctrl+Shift+L again to save logs."
+
+msgid "Failed to check for updates."
+msgstr "Failed to check for updates."
+
+msgid "Failed to download update.\nPlease report this error."
+msgstr "Failed to download update.\nPlease report this error."
+
+msgid "Update to {0}"
+msgstr "Update to {0}"
+
+msgid "Failed to clean up temporary files: {0}"
+msgstr "Failed to clean up temporary files: {0}"
+
+msgid "Failed to load scene."
+msgstr "Failed to load scene."
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "You're out of luck!"
+msgstr "You're out of luck!"
+
+msgid "Skin mixer"
+msgstr "Skin mixer"
+
+msgid "Randomized skin options"
+msgstr "Randomized skin options"
+
+msgid "Skin manager"
+msgstr "Skin manager"
+
+msgid "Skin info"
+msgstr "Skin info"
+
+msgid "Beatmap skins"
+msgstr "Beatmap skins"
+
+msgid "Skin modifier"
+msgstr "Skin modifier"
+
+msgid "Modifying: {0}"
+msgstr "Modifying: {0}"
+
+msgid "Modifying {0} skins"
+msgstr "Modifying {0} skins"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid " (animatable)"
+msgstr " (animatable)"
+
+msgid "[{0}]\n{1}:"
+msgstr "[{0}]\n{1}:"
+
+msgid "Copy entire section where:\n\n[{0}]\n{1}: {2}"
+msgstr "Copy entire section where:\n\n[{0}]\n{1}: {2}"
+
+msgid "Various skins"
+msgstr "Various skins"
+
+msgid "Unchanged"
+msgstr "Unchanged"
+
+msgid "Blank file"
+msgstr "Blank file"
+
+msgid "Playing: "
+msgstr "Playing: "
+
+msgid "This skin doesn't have these sounds."
+msgstr "This skin doesn't have these sounds."
+
+msgid "This skin doesn't have this sound."
+msgstr "This skin doesn't have this sound."
+
+msgid "Playing: {0}"
+msgstr "Playing: {0}"
+
+msgid "Override colours for \"{0}\""
+msgstr "Override colours for \"{0}\""
+
+msgid "Override colour for \"{0}\""
+msgstr "Override colour for \"{0}\""
+
+msgid "    Unhide from osu!"
+msgstr "    Unhide from osu!"
+
+msgid "{0} skins selected"
+msgstr "{0} skins selected"
+
+msgid "    Toggle hidden state"
+msgstr "    Toggle hidden state"
+
+msgid " (copy)"
+msgstr " (copy)"
+
+msgid "{0} (copy)"
+msgstr "{0} (copy)"
+
+msgid "A skin with this name already exists."
+msgstr "A skin with this name already exists."
+
+msgid "That doesn't seem right..."
+msgstr "That doesn't seem right..."
+
+msgid "Choose a suffix for the new skins"
+msgstr "Choose a suffix for the new skins"
+
+msgid "Invalid characters in skin name."
+msgstr "Invalid characters in skin name."
+
+msgid "Skin name cannot be empty."
+msgstr "Skin name cannot be empty."
+
+msgid "Skin name suffix cannot be empty."
+msgstr "Skin name suffix cannot be empty."
+
+msgid "New skin name cannot be the same as the original skin."
+msgstr "New skin name cannot be the same as the original skin."
+
+msgid "A skin with this name already exists. Choose a different name."
+msgstr "A skin with this name already exists. Choose a different name."
+
+msgid "Skin with this name already exists and will be replaced."
+msgstr "Skin with this name already exists and will be replaced."
+
+msgid "One or more skin names already exist. Choose a different suffix."
+msgstr "One or more skin names already exist. Choose a different suffix."
+
+msgid "Some skins will be replaced due to conflicting skin names."
+msgstr "Some skins will be replaced due to conflicting skin names."
+
+msgid "Right click for options..."
+msgstr "Right click for options..."
+
+msgid "You don't seem to have that skin downloaded."
+msgstr "You don't seem to have that skin downloaded."
+
+msgid "Last modified: {0}"
+msgstr "Last modified: {0}"
+
+msgid "No credited skins."
+msgstr "No credited skins."
+
+msgid "Credited skins:"
+msgstr "Credited skins:"
+
+msgid "Skin mix: {0}"
+msgstr "Skin mix: {0}"
+
+msgid "Modify {0}"
+msgstr "Modify {0}"
+
+msgid "Delete {0}"
+msgstr "Delete {0}"
+
+msgid "Duplicate {0}"
+msgstr "Duplicate {0}"
+
+msgid "Hide {0}"
+msgstr "Hide {0}"
+
+msgid "Unhide {0}"
+msgstr "Unhide {0}"
+
+msgid "Export {0}"
+msgstr "Export {0}"
+
+msgid "Just now"
+msgstr "Just now"
+
+msgid "{0} second ago"
+msgstr "{0} second ago"
+
+msgid "{0} seconds ago"
+msgstr "{0} seconds ago"
+
+msgid "{0} minute ago"
+msgstr "{0} minute ago"
+
+msgid "{0} minutes ago"
+msgstr "{0} minutes ago"
+
+msgid "{0} hour ago"
+msgstr "{0} hour ago"
+
+msgid "{0} hours ago"
+msgstr "{0} hours ago"
+
+msgid "{0} day ago"
+msgstr "{0} day ago"
+
+msgid "{0} days ago"
+msgstr "{0} days ago"
+
+msgid "{0} week ago"
+msgstr "{0} week ago"
+
+msgid "{0} weeks ago"
+msgstr "{0} weeks ago"
+
+msgid "{0} month ago"
+msgstr "{0} month ago"
+
+msgid "{0} months ago"
+msgstr "{0} months ago"
+
+msgid "{0} year ago"
+msgstr "{0} year ago"
+
+msgid "{0} years ago"
+msgstr "{0} years ago"
+
+msgid "Failed to load {0}/skin.ini"
+msgstr "Failed to load {0}/skin.ini"
+
+msgid "Failed to load {0}/Skin.ini"
+msgstr "Failed to load {0}/Skin.ini"
+
+msgid "Couldn't load incorrectly formatted skin credits file: {0}/{1}"
+msgstr "Couldn't load incorrectly formatted skin credits file: {0}/{1}"
+
+msgid "Writing changes..."
+msgstr "Writing changes..."
+
+msgid "Copying: {0}"
+msgstr "Copying: {0}"
+
+msgid "New skin not set."
+msgstr "New skin not set."
+
+msgid "Destination path is not in the skins folder."
+msgstr "Destination path is not in the skins folder."
+
+msgid "Failed to generate credits file for {0}. The skin was still created successfully, don't worry."
+msgstr "Failed to generate credits file for {0}. The skin was still created successfully, don't worry."
+
+msgid "Failed to generate at least one credits file. The skins was still created successfully, don't worry."
+msgstr "Failed to generate at least one credits file. The skins was still created successfully, don't worry."
+
+msgid "osu! executable not found at {0}"
+msgstr "osu! executable not found at {0}"
+
+msgid "Format chunk missing."
+msgstr "Format chunk missing."

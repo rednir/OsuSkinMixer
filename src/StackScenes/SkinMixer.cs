@@ -8,7 +8,7 @@ using System.IO;
 
 public partial class SkinMixer : StackScene
 {
-    public override string Title => "Skin mixer";
+    public override string Title => Tr("Skin mixer");
 
     private CancellationTokenSource CancellationTokenSource;
 
@@ -48,7 +48,7 @@ public partial class SkinMixer : StackScene
     {
         SkinOptionsSelector.Randomize();
 
-        EmitSignal(SignalName.ToastPushed, "Randomized skin options");
+        EmitSignal(SignalName.ToastPushed, Tr("Randomized skin options"));
     }
 
     private void RunSkinCreator(string skinName)

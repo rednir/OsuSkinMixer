@@ -6,6 +6,7 @@ using System.Security.Cryptography;
 using System.Text;
 using OsuSkinMixer.Autoload;
 using OsuSkinMixer.Statics;
+using static OsuSkinMixer.Statics.Localisation;
 
 /// <summary>Represents an osu! skin and provides methods to fetch its elements.</summary>
 public class OsuSkin
@@ -438,7 +439,7 @@ public class OsuSkin
             }
             catch (Exception ex)
             {
-                Settings.PushException(new InvalidOperationException($"Failed to load {Directory.FullName}/skin.ini", ex));
+                Settings.PushException(new InvalidOperationException(string.Format(Tr("Failed to load {0}/skin.ini"), Directory.FullName), ex));
             }
         }
         else if (File.Exists($"{Directory.FullName}/Skin.ini"))
@@ -450,7 +451,7 @@ public class OsuSkin
             }
             catch (Exception ex)
             {
-                Settings.PushException(new InvalidOperationException($"Failed to load {Directory.FullName}/Skin.ini", ex));
+                Settings.PushException(new InvalidOperationException(string.Format(Tr("Failed to load {0}/Skin.ini"), Directory.FullName), ex));
             }
         }
     }
@@ -472,7 +473,7 @@ public class OsuSkin
         }
         catch (Exception ex)
         {
-            Settings.PushException(new InvalidOperationException($"Couldn't load incorrectly formatted skin credits file: {Directory.FullName}/{OsuSkinCredits.FILE_NAME}", ex));
+            Settings.PushException(new InvalidOperationException(string.Format(Tr("Couldn't load incorrectly formatted skin credits file: {0}/{1}"), Directory.FullName, OsuSkinCredits.FILE_NAME), ex));
             _credits = new OsuSkinCredits();
         }
     }

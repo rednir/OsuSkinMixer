@@ -107,7 +107,7 @@ theme_override_constants/separation = 3
 [node name="SkinMixerButton" type="Button" parent="VBoxContainer" unique_id=108605205]
 unique_name_in_owner = true
 self_modulate = Color(1, 0.901961, 1, 1)
-custom_minimum_size = Vector2(350, 125)
+custom_minimum_size = Vector2(350, 138)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -116,15 +116,21 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_uhnb5")
 theme_override_styles/hover = SubResource("StyleBoxFlat_5hvhl")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/SkinMixerButton" unique_id=269179120]
-layout_mode = 0
-offset_left = 30.0
-offset_top = 30.0
-offset_right = 320.0
-offset_bottom = 95.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = 14.0
+offset_right = -28.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/SkinMixerButton/HBoxContainer" unique_id=1280936961]
 layout_mode = 2
-theme_override_constants/separation = 6
+size_flags_vertical = 4
+theme_override_constants/separation = 4
 
 [node name="Title" type="Label" parent="VBoxContainer/SkinMixerButton/HBoxContainer/VBoxContainer" unique_id=1911198353]
 layout_mode = 2
@@ -148,7 +154,7 @@ stretch_mode = 5
 [node name="SkinModifierButton" type="Button" parent="VBoxContainer" unique_id=631024084]
 unique_name_in_owner = true
 self_modulate = Color(1, 0.952941, 1, 1)
-custom_minimum_size = Vector2(350, 125)
+custom_minimum_size = Vector2(350, 138)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -157,15 +163,21 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_g8k5c")
 theme_override_styles/hover = SubResource("StyleBoxFlat_eakda")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/SkinModifierButton" unique_id=1505856325]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_left = 28.0
-offset_top = 21.0
-offset_right = 320.0
-offset_bottom = 106.0
+offset_top = 14.0
+offset_right = -28.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/SkinModifierButton/HBoxContainer" unique_id=1796069544]
 layout_mode = 2
-theme_override_constants/separation = 6
+size_flags_vertical = 4
+theme_override_constants/separation = 4
 
 [node name="Title" type="Label" parent="VBoxContainer/SkinModifierButton/HBoxContainer/VBoxContainer" unique_id=1332823062]
 layout_mode = 2
@@ -188,7 +200,7 @@ stretch_mode = 5
 
 [node name="SkinManagerButton" type="Button" parent="VBoxContainer" unique_id=382845982]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(350, 125)
+custom_minimum_size = Vector2(350, 138)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -197,15 +209,21 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_l2v3f")
 theme_override_styles/hover = SubResource("StyleBoxFlat_pnb3k")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/SkinManagerButton" unique_id=1149883502]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_left = 28.0
-offset_top = 18.0
-offset_right = 320.0
-offset_bottom = 103.0
+offset_top = 14.0
+offset_right = -28.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/SkinManagerButton/HBoxContainer" unique_id=2052085608]
 layout_mode = 2
-theme_override_constants/separation = 6
+size_flags_vertical = 4
+theme_override_constants/separation = 4
 
 [node name="Title" type="Label" parent="VBoxContainer/SkinManagerButton/HBoxContainer/VBoxContainer" unique_id=305093049]
 layout_mode = 2
@@ -229,7 +247,7 @@ stretch_mode = 5
 [node name="BeatmapSkinsButton" type="Button" parent="." unique_id=1562563294]
 unique_name_in_owner = true
 visible = false
-custom_minimum_size = Vector2(350, 125)
+custom_minimum_size = Vector2(350, 138)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -238,15 +256,21 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_0wpn5")
 theme_override_styles/hover = SubResource("StyleBoxFlat_w4qk4")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="BeatmapSkinsButton" unique_id=858749799]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_left = 28.0
-offset_top = 29.0
-offset_right = 320.0
-offset_bottom = 94.0
+offset_top = 14.0
+offset_right = -28.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="BeatmapSkinsButton/HBoxContainer" unique_id=934371576]
 layout_mode = 2
-theme_override_constants/separation = 6
+size_flags_vertical = 4
+theme_override_constants/separation = 4
 
 [node name="Title" type="Label" parent="BeatmapSkinsButton/HBoxContainer/VBoxContainer" unique_id=79386820]
 layout_mode = 2

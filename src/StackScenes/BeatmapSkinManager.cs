@@ -5,7 +5,7 @@ using System;
 
 public partial class BeatmapSkinManager : StackScene
 {
-    public override string Title => "Beatmap skins";
+    public override string Title => Tr("Beatmap skins");
 
     public override void _Ready()
 	{

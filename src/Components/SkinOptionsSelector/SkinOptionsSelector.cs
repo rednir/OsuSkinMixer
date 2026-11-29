@@ -229,7 +229,7 @@ public partial class SkinOptionsSelector : PanelContainer
 
             PreviewAudioStreamQueue.Clear();
 
-            StringBuilder toastContent = new("Playing: ");
+            StringBuilder toastContent = new(Tr("Playing: "));
             foreach (var fileName in parentSkinOption.PreviewFileNames)
             {
                 AudioStream stream = skin.GetAudioStream(fileName);
@@ -243,7 +243,7 @@ public partial class SkinOptionsSelector : PanelContainer
 
             if (PreviewAudioStreamQueue.Count == 0)
             {
-                Settings.PushToast($"This skin doesn't have these sounds.");
+                Settings.PushToast(Tr("This skin doesn't have these sounds."));
                 previewFinishedAction?.Invoke();
                 previewFinishedAction = null;
                 return;
@@ -262,13 +262,13 @@ public partial class SkinOptionsSelector : PanelContainer
 
             if (stream is null)
             {
-                Settings.PushToast($"This skin doesn't have this sound.");
+                Settings.PushToast(Tr("This skin doesn't have this sound."));
                 previewFinishedAction?.Invoke();
                 previewFinishedAction = null;
                 return;
             }
 
-            Settings.PushToast($"Playing: {skinFileOption.IncludeFileName}");
+            Settings.PushToast(string.Format(Tr("Playing: {0}"), skinFileOption.Name));
 
             PlayNextPreviewAudio();
         }

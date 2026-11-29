@@ -44,6 +44,10 @@ window/size/viewport_height=500
 window/energy_saving/keep_screen_on=false
 window/subwindows/embed_subwindows=false
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://src/Locales/en.po", "res://src/Locales/zh_CN.po")
+
 [dotnet]
 
 project/assembly_name="OsuSkinMixer"

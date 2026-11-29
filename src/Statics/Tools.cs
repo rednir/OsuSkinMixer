@@ -17,7 +17,7 @@ public static class Tools
         string osuPath = Path.Combine(Settings.Content.OsuFolder, "osu!.exe");
 
         if (!File.Exists(osuPath))
-            throw new FileNotFoundException($"osu! executable not found at {osuPath}");
+            throw new FileNotFoundException(string.Format(Localisation.Tr("osu! executable not found at {0}"), osuPath));
 
         string oskDestPath = $"{Settings.TempFolderPath}/{skin.Name}.osk";
 
@@ -107,7 +107,7 @@ public static class Tools
             else if (next == "data")
             {
                 if (bitsPerSample == 0)
-                    throw new InvalidDataException("Format chunk missing.");
+                    throw new InvalidDataException(Localisation.Tr("Format chunk missing."));
 
                 int audioDataSize = bytes[i + 4] + (bytes[i + 5] << 8) + (bytes[i + 6] << 16) + (bytes[i + 7] << 24);
                 int dataStartIndex = i + 8;

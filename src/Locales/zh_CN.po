@@ -1,0 +1,1644 @@
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "    Delete skin"
+msgstr "    删除皮肤"
+
+msgid "This is a description."
+msgstr "说明文本"
+
+msgid "Couldn't find the one?"
+msgstr "没找到心仪的皮肤？"
+
+msgid "  Get more skins"
+msgstr "  获取更多皮肤"
+
+msgid "Delete 5 skins\n"
+msgstr "删除 5 个皮肤\n"
+
+msgid "5 minutes ago\n"
+msgstr "5 分钟前\n"
+
+msgid "Undo"
+msgstr "撤销"
+
+msgid "Remove this combo colour"
+msgstr "移除此连击颜色"
+
+msgid "Override colours for SKIN NAME GOES HERE"
+msgstr "覆盖皮肤的连击颜色"
+
+msgid "Reset override"
+msgstr "重置覆盖"
+
+msgid "Reset combo colours"
+msgstr "重置连击颜色"
+
+msgid "Add combo colour"
+msgstr "添加连击颜色"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Advanced options"
+msgstr "高级选项"
+
+msgid "Don't modify cursortrail.png"
+msgstr "不修改光标拖尾"
+
+msgid "Don't modify cursormiddle.png"
+msgstr "不修改光标中心点"
+
+msgid "Saturation threshold"
+msgstr "饱和度阈值"
+
+msgid "Use a lower value if the cursor is not being recoloured (default 0.1)"
+msgstr "若光标未能成功改色，请调低此值（默认 0.1）"
+
+msgid "Override colour for SKIN NAME GOES HERE"
+msgstr "覆盖皮肤的光标颜色"
+
+msgid "This skin is hidden"
+msgstr "此皮肤已隐藏"
+
+msgid "This preview may not accurately reflect in-game visuals."
+msgstr "预览效果可能与游戏内实际表现略有差异。"
+
+msgid "Do you play lazer?"
+msgstr "你在玩 osu!lazer 吗？"
+
+msgid "There's now an experimental version of osu! skin mixer available, with support for the lazer client."
+msgstr "现已推出支持 osu!lazer 客户端的 osu! skin mixer 实验版本。"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Learn more"
+msgstr "了解更多"
+
+msgid "Just a second..."
+msgstr "请稍候..."
+
+msgid "Loading description..."
+msgstr "正在加载..."
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "This is a popup"
+msgstr "提示"
+
+msgid "Click OK to fix all your problems"
+msgstr "点击确定继续"
+
+msgid "OK"
+msgstr "确定"
+
+msgid "Are you sure?"
+msgstr "确定吗？"
+
+msgid "Your actions have consequences, be warned."
+msgstr "请确认是否执行此操作。"
+
+msgid "Nah.."
+msgstr "取消"
+
+msgid "Yes!"
+msgstr "确定"
+
+msgid "Places to get skins"
+msgstr "皮肤获取网站"
+
+msgid "These are links to popular osu! skin websites of which the contents of are not affiliated or endorsed by osu! skin mixer nor by osu!, so use them at your own discretion and risk."
+msgstr "以下是常用的第三方 osu! 皮肤网站，其内容与 osu! skin mixer 及 osu! 官方无关，请自行甄别使用。"
+
+msgid "osu! skinning forums"
+msgstr "osu! 皮肤论坛"
+
+msgid "The official place to explore skins"
+msgstr "探索皮肤的官方社区版块"
+
+msgid "The biggest osu! skins reddit community"
+msgstr "最大的 Reddit osu! 皮肤社区"
+
+msgid "A modern and actively kept skin collection"
+msgstr "现代化且持续维护的皮肤库"
+
+msgid "Get top player skins"
+msgstr "获取顶尖玩家同款皮肤"
+
+msgid "Skinship's compendium"
+msgstr "Skinship 皮肤图鉴"
+
+msgid "An elegant way to browse completed skins"
+msgstr "优雅浏览精选完整皮肤"
+
+msgid "History"
+msgstr "操作记录"
+
+msgid "Your recent operations this session lie here."
+msgstr "本次运行期间的近期操作记录如下。"
+
+msgid "    Open in osu!"
+msgstr "    在 osu! 中打开"
+
+msgid "    Open folder"
+msgstr "    打开文件夹"
+
+msgid "    Modify skin"
+msgstr "    修改皮肤"
+
+msgid "    Hide from osu!"
+msgstr "    在 osu! 中隐藏"
+
+msgid "    Export as .osk"
+msgstr "    导出为 .osk"
+
+msgid "    Rename"
+msgstr "    重命名"
+
+msgid "    Duplicate"
+msgstr "    创建副本"
+
+msgid "    Delete"
+msgstr "    删除"
+
+msgid "Delete this skin?"
+msgstr "删除此皮肤？"
+
+msgid "The skin will be deleted permanently after osu! skin mixer closes."
+msgstr "该皮肤将在关闭 osu! skin mixer 后被永久删除。"
+
+msgid "Resolve skin conflict"
+msgstr "解决皮肤冲突"
+
+msgid "A skin and a hidden skin both share the same name. You must resolve this conflict by either renaming or deleting one skin, then press the \"Done\" button."
+msgstr "存在同名的可见皮肤与隐藏皮肤。请重命名或删除其中一个以解决冲突，然后点击“完成”按钮。"
+
+msgid "Conflict not resolved"
+msgstr "冲突尚未解决"
+
+msgid "You need to delete or rename one of the skins before you can continue."
+msgstr "请先删除或重命名其中一个皮肤后再继续。"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Install latest update"
+msgstr "安装最新更新"
+
+msgid "Automatically download updates"
+msgstr "自动下载更新"
+
+msgid "Use compact skin selector"
+msgstr "使用紧凑型皮肤选择器"
+
+msgid "Notify on change to skins folder"
+msgstr "皮肤文件夹变动时通知"
+
+msgid "Disable HiDPI scaling"
+msgstr "禁用高分屏缩放 (HiDPI)"
+
+msgid "Volume"
+msgstr "音量"
+
+msgid "Change osu! folder location"
+msgstr "更改 osu! 文件夹位置"
+
+msgid "Donate or send feedback"
+msgstr "赞助或反馈问题"
+
+msgid "Open user data folder"
+msgstr "打开用户数据文件夹"
+
+msgid "Downloading latest update"
+msgstr "正在下载最新更新"
+
+msgid "This may take a while depending on your internet speeds."
+msgstr "具体耗时取决于你的网络速度，请稍候。"
+
+msgid "Open a Directory"
+msgstr "选择文件夹"
+
+msgid "Set your osu! folder"
+msgstr "设置 osu! 文件夹"
+
+msgid "Please set the path to your osu! folder.\nIf the below already looks correct, you're good to go!"
+msgstr "请设置你的 osu! 安装文件夹路径。\n如果下方路径无误，直接点击完成即可！"
+
+msgid "Click the folder to browse"
+msgstr "点击右侧按钮浏览文件夹"
+
+msgid "  Browse"
+msgstr "  浏览"
+
+msgid "Name your skin"
+msgstr "为皮肤命名"
+
+msgid "Confirm"
+msgstr "确认"
+
+msgid "Search for a skin"
+msgstr "搜索皮肤"
+
+msgid "Preview audio"
+msgstr "试听音效"
+
+msgid "Unknown author"
+msgstr "未知作者"
+
+msgid "The skin was deleted."
+msgstr "该皮肤已被删除。"
+
+msgid "  Undo"
+msgstr "  撤销"
+
+msgid "Open in osu!"
+msgstr "在 osu! 中打开"
+
+msgid "Modify skin"
+msgstr "修改皮肤"
+
+msgid "Open folder"
+msgstr "打开文件夹"
+
+msgid "Skins credited:"
+msgstr "皮肤元素来源："
+
+msgid "Last modified: 1st January 2023"
+msgstr "最后修改：2023年1月1日"
+
+msgid "Credited elements for this skin:"
+msgstr "来自该皮肤的元素："
+
+msgid "osu! skin mixer automatically generates these credits when you create a skin with it."
+msgstr "使用 osu! skin mixer 创建或修改皮肤时会自动生成此来源记录。"
+
+msgid "Skin option:"
+msgstr "皮肤选项："
+
+msgid "Default skin"
+msgstr "默认皮肤"
+
+msgid "Choose skin elements"
+msgstr "选择皮肤元素"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Last modified"
+msgstr "最近修改"
+
+msgid "Hidden first"
+msgstr "隐藏优先"
+
+msgid "Selected first"
+msgstr "已选优先"
+
+msgid "Hold on..."
+msgstr "请稍等..."
+
+msgid "We're making some final touches.\nOnce we're done, we'll close osu! skin mixer for you.\n"
+msgstr "正在完成收尾工作。\n处理完毕后将自动关闭 osu! skin mixer。\n"
+
+msgid "Close anyway"
+msgstr "强制关闭"
+
+msgid "Running auto-updater..."
+msgstr "正在运行自动更新程序..."
+
+msgid "osu! skin mixer is already running!\nWaiting for other instances to close..."
+msgstr "osu! skin mixer 已在运行中！\n正在等待其他实例关闭..."
+
+msgid "Something went wrong"
+msgstr "出错了"
+
+msgid "We failed to start osu! skin mixer. Please report this error."
+msgstr "启动 osu! skin mixer 失败，请反馈此错误。"
+
+msgid "Update canceled "
+msgstr "更新已取消"
+
+msgid "If you want to disable auto-updating, you can do so in the settings menu.\n\nOr if the update failed due to an error, please report the issue."
+msgstr "如需关闭自动更新，可在设置菜单中禁用。\n\n如果更新因错误而失败，请反馈此问题。"
+
+msgid "Updates available"
+msgstr "发现新版本"
+
+msgid "To ensure you have the latest fixes and features, install the latest osu! skin mixer."
+msgstr "建议安装最新版 osu! skin mixer 以获取最新功能与问题修复。"
+
+msgid "Remind me later"
+msgstr "稍后提醒"
+
+msgid "Install"
+msgstr "立即安装"
+
+msgid "Filter skins"
+msgstr "筛选皮肤"
+
+msgid "Create a skin mix!"
+msgstr "创建混合皮肤"
+
+msgid "Use elements from existing skins to make a new skin"
+msgstr "组合现有皮肤中的元素来制作全新皮肤"
+
+msgid "Modify a skin"
+msgstr "修改现有皮肤"
+
+msgid "•  Swap out elements\n•  Make circles insta-fade\n•  Add smooth cursor trails"
+msgstr "•  替换单个皮肤元素\n•  制作无渐隐打击圈\n•  添加平滑光标拖尾"
+
+msgid "Manage your skins"
+msgstr "管理本地皮肤"
+
+msgid "•  See your installed skins\n•  Hide skins from osu!\n•  Duplicate, delete and export skins"
+msgstr "•  查看已安装的皮肤\n•  在 osu! 中隐藏皮肤\n•  复制、删除与导出皮肤"
+
+msgid "View beatmap skins"
+msgstr "查看谱面皮肤"
+
+msgid "Export hitsounds and other skin elements\nfrom your beatmaps"
+msgstr "从谱面中导出打击音效\n及其他皮肤元素"
+
+msgid "  Get skins"
+msgstr "  获取皮肤"
+
+msgid "I'm feeling lucky"
+msgstr "手气不错"
+
+msgid "Developed by rednir\nNot affiliated with the creators of osu!"
+msgstr "由 rednir 开发\n与 osu! 官方无关"
+
+msgid "Thanks for using osu! skin mixer! If I have saved you some time, and you are feeling generous, please consider donating!"
+msgstr "感谢使用 osu! skin mixer！如果这款工具为你节省了时间，不妨考虑赞助支持作者！"
+
+msgid " I'm interested"
+msgstr " 我有兴趣"
+
+msgid "Don't ask again"
+msgstr "不再提示"
+
+msgid "Select all visible"
+msgstr "全选当前可见项"
+
+msgid "Deselect all visible"
+msgstr "取消全选可见项"
+
+msgid "Manage selected skin(s)"
+msgstr "管理已选皮肤"
+
+msgid "Really delete?"
+msgstr "确定删除吗？"
+
+msgid "The skin(s) will be deleted permanently after osu! skin mixer closes."
+msgstr "所选皮肤将在关闭 osu! skin mixer 后被永久删除。"
+
+msgid "Randomise"
+msgstr "随机搭配"
+
+msgid "Create skin"
+msgstr "生成皮肤"
+
+msgid "Creating skin..."
+msgstr "正在生成皮肤..."
+
+msgid "Modify skin elements"
+msgstr "修改皮肤元素"
+
+msgid "Use the default skin for this element"
+msgstr "此元素使用默认皮肤"
+
+msgid "Blank"
+msgstr "空白透明"
+
+msgid "Use a blank image for this element if possible"
+msgstr "尽可能为此元素使用空白图像或静音文件"
+
+msgid "Modify combo colours"
+msgstr "修改连击颜色"
+
+msgid "Pick combo colours using a colour picker"
+msgstr "使用取色器自定义连击颜色"
+
+msgid "Modify cursor colour"
+msgstr "修改光标颜色"
+
+msgid "Change the colour of your cursor"
+msgstr "更改光标的颜色"
+
+msgid "Experimental modifications"
+msgstr "实验性修改"
+
+msgid "Your mileage may vary!"
+msgstr "实际效果可能因皮肤而异！"
+
+msgid "Instafade hitcircles"
+msgstr "无渐隐打击圈"
+
+msgid "Smooth cursor trail"
+msgstr "平滑光标拖尾"
+
+msgid "Remove interface animations"
+msgstr "移除界面动画"
+
+msgid "Please note, instafade hitcircles can only have one combo colour. The skin's Combo1 will be used."
+msgstr "注意：无渐隐打击圈仅支持单一连击颜色，将使用皮肤的连击颜色 1。"
+
+msgid "Apply changes"
+msgstr "应用修改"
+
+msgid "Modifying..."
+msgstr "正在修改..."
+
+msgid "Choose one or more skins to modify"
+msgstr "选择一个或多个要修改的皮肤"
+
+msgid "You can choose one skin or several skins!"
+msgstr "支持同时批量修改多个皮肤！"
+
+msgid "Make a copy of the skins first  "
+msgstr "先创建皮肤副本  "
+
+msgid "Continue"
+msgstr "继续"
+
+msgid "Interface"
+msgstr "菜单界面"
+
+msgid "Main menu"
+msgstr "主菜单"
+
+msgid "Welcome text (req. supporter)"
+msgstr "欢迎文字（需 Supporter）"
+
+msgid "Background image (req. supporter)"
+msgstr "背景图片（需 Supporter）"
+
+msgid "Snow"
+msgstr "雪花特效"
+
+msgid "[skin.ini] MenuGlow"
+msgstr "[skin.ini] 主菜单发光颜色"
+
+msgid "Song select"
+msgstr "选歌界面"
+
+msgid "Ranking icons"
+msgstr "评级图标"
+
+msgid "D rank"
+msgstr "D 评级"
+
+msgid "C rank"
+msgstr "C 评级"
+
+msgid "B rank"
+msgstr "B 评级"
+
+msgid "A rank"
+msgstr "A 评级"
+
+msgid "S rank"
+msgstr "S 评级"
+
+msgid "S rank (hidden)"
+msgstr "银 S 评级 (HD/FL)"
+
+msgid "SS rank"
+msgstr "SS 评级"
+
+msgid "SS rank (hidden)"
+msgstr "银 SS 评级 (HD/FL)"
+
+msgid "Button"
+msgstr "按钮"
+
+msgid "button-left.png"
+msgstr "按钮左侧"
+
+msgid "button-middle.png"
+msgstr "按钮中部"
+
+msgid "button-right.png"
+msgstr "按钮右侧"
+
+msgid "Bottom bar buttons"
+msgstr "底栏按钮"
+
+msgid "selection-mode*.png"
+msgstr "模式按钮"
+
+msgid "selection-mods*.png"
+msgstr "Mod 按钮"
+
+msgid "selection-options*.png"
+msgstr "选项按钮"
+
+msgid "selection-random*.png"
+msgstr "随机按钮"
+
+msgid "Gamemode icons (background)"
+msgstr "模式图标（背景水印）"
+
+msgid "mode-osu.png"
+msgstr "osu!"
+
+msgid "mode-taiko.png"
+msgstr "osu!taiko"
+
+msgid "mode-fruits.png"
+msgstr "osu!catch"
+
+msgid "mode-mania.png"
+msgstr "osu!mania"
+
+msgid "Gamemode icons (selection menu)"
+msgstr "模式图标（模式菜单）"
+
+msgid "mode-osu-med.png"
+msgstr "osu!"
+
+msgid "mode-taiko-med.png"
+msgstr "osu!taiko"
+
+msgid "mode-fruits-med.png"
+msgstr "osu!catch"
+
+msgid "mode-mania-med.png"
+msgstr "osu!mania"
+
+msgid "Gamemode icons (bottom bar)"
+msgstr "模式图标（底栏）"
+
+msgid "mode-osu-small.png"
+msgstr "osu!"
+
+msgid "mode-taiko-small.png"
+msgstr "osu!taiko"
+
+msgid "mode-fruits-small.png"
+msgstr "osu!catch"
+
+msgid "mode-mania-small.png"
+msgstr "osu!mania"
+
+msgid "Back button"
+msgstr "返回按钮"
+
+msgid "Beatmap/scoreboard item"
+msgstr "谱面 / 成绩栏背景"
+
+msgid "Offset wizard tick"
+msgstr "延迟向导节拍点"
+
+msgid "Tab"
+msgstr "标签页"
+
+msgid "Difficulty star"
+msgstr "难度星标"
+
+msgid "songselect-bottom.png"
+msgstr "选歌底栏"
+
+msgid "songselect-top.png"
+msgstr "选歌顶栏"
+
+msgid "[skin.ini] SongSelectActiveText"
+msgstr "[skin.ini] 选中谱面文字颜色"
+
+msgid "[skin.ini] SongSelectInactiveText"
+msgstr "[skin.ini] 未选中谱面文字颜色"
+
+msgid "Mod icons"
+msgstr "Mod 图标"
+
+msgid "Autoplay"
+msgstr "自动 (AT)"
+
+msgid "Cinema"
+msgstr "影院 (CM)"
+
+msgid "Double Time"
+msgstr "倍速 (DT)"
+
+msgid "Easy"
+msgstr "简单 (EZ)"
+
+msgid "Fade-in"
+msgstr "渐隐 (FI)"
+
+msgid "Flashlight"
+msgstr "手电筒 (FL)"
+
+msgid "Half Time"
+msgstr "慢速 (HT)"
+
+msgid "Hard Rock"
+msgstr "困难 (HR)"
+
+msgid "Hidden"
+msgstr "隐藏 (HD)"
+
+msgid "Co-op"
+msgstr "双人合作 (2P)"
+
+msgid "Mirror"
+msgstr "镜像 (MR)"
+
+msgid "Nightcore"
+msgstr "夜核 (NC)"
+
+msgid "No Fail"
+msgstr "无失败 (NF)"
+
+msgid "Perfect"
+msgstr "完美 (PF)"
+
+msgid "Random"
+msgstr "随机 (RD)"
+
+msgid "Relax"
+msgstr "休闲 (RX)"
+
+msgid "Autopilot"
+msgstr "自动定位 (AP)"
+
+msgid "ScoreV2"
+msgstr "ScoreV2 (SV2)"
+
+msgid "Spun Out"
+msgstr "自动转盘 (SO)"
+
+msgid "Sudden Death"
+msgstr "突然死亡 (SD)"
+
+msgid "Target Practice"
+msgstr "目标练习 (TP)"
+
+msgid "Touch Device"
+msgstr "触屏设备 (TD)"
+
+msgid "Results screen"
+msgstr "结算界面"
+
+msgid "Ranking panel"
+msgstr "结算面板"
+
+msgid "Ranking title"
+msgstr "结算标题"
+
+msgid "Accuracy title"
+msgstr "准度标题"
+
+msgid "Max combo title"
+msgstr "最大连击标题"
+
+msgid "Peformance graph"
+msgstr "发挥曲线图"
+
+msgid "Perfect combo text"
+msgstr "全连提示图"
+
+msgid "Retry button"
+msgstr "重试按钮"
+
+msgid "Watch replay button"
+msgstr "回放按钮（旧版）"
+
+msgid "Multi winner"
+msgstr "多人获胜标识"
+
+msgid "Pause/Fail screen"
+msgstr "暂停 / 失败界面"
+
+msgid "Pause overlay"
+msgstr "暂停遮罩"
+
+msgid "Fail background"
+msgstr "失败背景"
+
+msgid "Continue button"
+msgstr "继续按钮"
+
+msgid "Selection arrow"
+msgstr "选择箭头"
+
+msgid "In-game"
+msgstr "游戏内"
+
+msgid "Health bar"
+msgstr "血条"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Fill"
+msgstr "血条填充"
+
+msgid "Passing zone marker"
+msgstr "正常区标记"
+
+msgid "Warning zone marker"
+msgstr "警告区标记"
+
+msgid "Critical zone marker"
+msgstr "危险区标记"
+
+msgid "Marker (override)"
+msgstr "血条游标"
+
+msgid "Countdown"
+msgstr "倒计时语音"
+
+msgid "Fonts"
+msgstr "数字字体"
+
+msgid "Score entry"
+msgstr "计分板数字"
+
+msgid "Score/accuracy/combo"
+msgstr "分数 / 准度 / 连击"
+
+msgid "[skin.ini] ScorePrefix"
+msgstr "[skin.ini] 分数字体前缀"
+
+msgid "[skin.ini] ScoreOverlap"
+msgstr "[skin.ini] 分数字体间距"
+
+msgid "[skin.ini] ComboPrefix"
+msgstr "[skin.ini] 连击字体前缀"
+
+msgid "[skin.ini] ComboOverlap"
+msgstr "[skin.ini] 连击字体间距"
+
+msgid "Key overlay"
+msgstr "按键显示"
+
+msgid "Key"
+msgstr "按键框"
+
+msgid "[skin.ini] InputOverlayText"
+msgstr "[skin.ini] 按键计数文字颜色"
+
+msgid "Skip button"
+msgstr "跳过按钮"
+
+msgid "Section pass"
+msgstr "分段通过"
+
+msgid "Section fail"
+msgstr "分段未通过"
+
+msgid "Warning/selection arrows"
+msgstr "警告 / 选择箭头"
+
+msgid "Warning arrows"
+msgstr "警告箭头"
+
+msgid "Unranked text"
+msgstr "非计分提示 (Unranked)"
+
+msgid "Masking border"
+msgstr "遮罩边框"
+
+msgid "Spinner RPM"
+msgstr "转盘转速背景"
+
+msgid "[skin.ini] ComboBurstRandom"
+msgstr "[skin.ini] 随机连击爆发图"
+
+msgid "Gameplay"
+msgstr "游玩元素"
+
+msgid "Hitcircles"
+msgstr "打击圈"
+
+msgid "Approach circle"
+msgstr "缩圈"
+
+msgid "Numbers"
+msgstr "圈内数字"
+
+msgid "Hitcircle"
+msgstr "打击圈"
+
+msgid "Hitcircle overlay"
+msgstr "打击圈外层"
+
+msgid "Editor selection"
+msgstr "编辑器选中圈"
+
+msgid "Target practice hitcircle"
+msgstr "目标练习打击圈"
+
+msgid "[skin.ini] HitCircleOverlayAboveNumber"
+msgstr "[skin.ini] 打击圈外层置于数字上方"
+
+msgid "[skin.ini] HitCirclePrefix"
+msgstr "[skin.ini] 圈内数字前缀"
+
+msgid "[skin.ini] HitCircleOverlap"
+msgstr "[skin.ini] 圈内数字间距"
+
+msgid "Sliders"
+msgstr "滑条"
+
+msgid "Slider ball"
+msgstr "滑条球"
+
+msgid "Slider end circle"
+msgstr "滑条尾"
+
+msgid "Slider follow circle"
+msgstr "滑条跟随圈"
+
+msgid "Slider tick"
+msgstr "滑条小点"
+
+msgid "Slider start circle"
+msgstr "滑条头"
+
+msgid "Reverse arrow"
+msgstr "折返箭头"
+
+msgid "Legacy slider point"
+msgstr "旧版滑条加分点"
+
+msgid "[skin.ini] AllowSliderBallTint"
+msgstr "[skin.ini] 滑条球跟随连击染色"
+
+msgid "[skin.ini] SliderBallFlip"
+msgstr "[skin.ini] 滑条球折返翻转"
+
+msgid "[skin.ini] SliderBall"
+msgstr "[skin.ini] 滑条球颜色"
+
+msgid "[skin.ini] SliderBorder"
+msgstr "[skin.ini] 滑条边框颜色"
+
+msgid "[skin.ini] SliderTrackOverride"
+msgstr "[skin.ini] 滑条主体颜色"
+
+msgid "Combo Colours"
+msgstr "连击颜色"
+
+msgid "[skin.ini] Combo1"
+msgstr "[skin.ini] 连击颜色 1"
+
+msgid "[skin.ini] Combo2"
+msgstr "[skin.ini] 连击颜色 2"
+
+msgid "[skin.ini] Combo3"
+msgstr "[skin.ini] 连击颜色 3"
+
+msgid "[skin.ini] Combo4"
+msgstr "[skin.ini] 连击颜色 4"
+
+msgid "[skin.ini] Combo5"
+msgstr "[skin.ini] 连击颜色 5"
+
+msgid "[skin.ini] Combo6"
+msgstr "[skin.ini] 连击颜色 6"
+
+msgid "[skin.ini] Combo7"
+msgstr "[skin.ini] 连击颜色 7"
+
+msgid "[skin.ini] Combo8"
+msgstr "[skin.ini] 连击颜色 8"
+
+msgid "Spinners"
+msgstr "转盘"
+
+msgid "spinner-approachcircle.png"
+msgstr "转盘缩圈"
+
+msgid "spinner-background.png"
+msgstr "转盘背景"
+
+msgid "spinner-bottom.png"
+msgstr "转盘底盘"
+
+msgid "spinner-circle.png"
+msgstr "转盘主圆盘"
+
+msgid "spinner-clear.png"
+msgstr "转盘 Clear 提示"
+
+msgid "spinner-glow.png"
+msgstr "转盘外发光"
+
+msgid "spinner-metre.png"
+msgstr "转盘蓄力槽"
+
+msgid "spinner-middle.png"
+msgstr "转盘中心"
+
+msgid "spinner-middle2.png"
+msgstr "转盘中心点"
+
+msgid "spinner-osu.png"
+msgstr "转盘 osu! 字样"
+
+msgid "spinner-spin.png"
+msgstr "转盘 Spin 提示"
+
+msgid "spinner-top.png"
+msgstr "转盘顶层"
+
+msgid "[skin.ini] SpinnerFadePlayfield"
+msgstr "[skin.ini] 转盘时背景渐暗"
+
+msgid "[skin.ini] SpinnerNoBlink"
+msgstr "[skin.ini] 转盘蓄力槽不闪烁"
+
+msgid "[skin.ini] SpinnerBackground"
+msgstr "[skin.ini] 转盘背景颜色"
+
+msgid "[skin.ini] StarBreakAdditive"
+msgstr "[skin.ini] 星星粒子颜色"
+
+msgid "Hit judgements"
+msgstr "判定"
+
+msgid "Image"
+msgstr "图像"
+
+msgid "Particles"
+msgstr "粒子"
+
+msgid "Image (katsu)"
+msgstr "判定图 (喝/300k)"
+
+msgid "Image (geki)"
+msgstr "判定图 (激/300g)"
+
+msgid "Follow points"
+msgstr "引导线"
+
+msgid "Combo burst"
+msgstr "连击爆发"
+
+msgid "Pippidon"
+msgstr "Pippidon（吉祥物）"
+
+msgid "pippidonclear.png"
+msgstr "Pippidon 通关动作"
+
+msgid "pippidonfail.png"
+msgstr "Pippidon 失误动作"
+
+msgid "pippidonfailidle.png"
+msgstr "Pippidon 待机动作"
+
+msgid "pippidonfailkiai.png"
+msgstr "Pippidon Kiai 动作"
+
+msgid "spinner-warning.png"
+msgstr "转盘提示图标"
+
+msgid "taiko-bar-left.png"
+msgstr "轨道左侧面板"
+
+msgid "taiko-bar-right-glow.png"
+msgstr "轨道右侧 Kiai 发光"
+
+msgid "taiko-bar-right.png"
+msgstr "轨道右侧背景"
+
+msgid "taiko-barline.png"
+msgstr "小节线"
+
+msgid "taiko-drum-inner.png"
+msgstr "左侧鼓面（红 / 咚）"
+
+msgid "taiko-drum-outer.png"
+msgstr "左侧鼓边（蓝 / 咔）"
+
+msgid "taiko-flower-group.png"
+msgstr "通关礼花特效"
+
+msgid "taiko-glow.png"
+msgstr "判定圈发光"
+
+msgid "taiko-roll-end.png"
+msgstr "连打条尾部"
+
+msgid "taiko-roll-middle.png"
+msgstr "连打条主体"
+
+msgid "taiko-slider-fail.png"
+msgstr "连打失败轨道"
+
+msgid "taiko-slider.png"
+msgstr "连打轨道"
+
+msgid "taikobigcircle*.png"
+msgstr "大音符"
+
+msgid "taikohitcircle*.png"
+msgstr "普通音符"
+
+msgid "comboburst-fruits.png"
+msgstr "连击爆发图"
+
+msgid "fruit-apple*.png"
+msgstr "苹果"
+
+msgid "fruit-bananas*.png"
+msgstr "香蕉"
+
+msgid "fruit-catcher-fail.png"
+msgstr "接果盘（失误）"
+
+msgid "fruit-catcher-idle.png"
+msgstr "接果盘（常态）"
+
+msgid "fruit-catcher-kiai.png"
+msgstr "接果盘（Kiai）"
+
+msgid "fruit-drop*.png"
+msgstr "水滴 / 小果粒"
+
+msgid "fruit-grapes*.png"
+msgstr "葡萄"
+
+msgid "fruit-orange*.png"
+msgstr "橙子"
+
+msgid "fruit-pear*.png"
+msgstr "梨"
+
+msgid "fruit-ryuuta.png"
+msgstr "Ryuuta（谱面小人）"
+
+msgid "[skin.ini] HyperDash"
+msgstr "[skin.ini] 冲刺 (HyperDash) 颜色"
+
+msgid "[skin.ini] HyperDashFruit"
+msgstr "[skin.ini] 冲刺水果颜色"
+
+msgid "[skin.ini] HyperDashAfterImage"
+msgstr "[skin.ini] 冲刺残影颜色"
+
+msgid "comboburst-mania.png"
+msgstr "连击爆发图"
+
+msgid "mania*.png"
+msgstr "键位与音符贴图"
+
+msgid "lighting*.png"
+msgstr "打击光效"
+
+msgid "[skin.ini] Keys: 1"
+msgstr "[skin.ini] 1K 轨道配置"
+
+msgid "[skin.ini] Keys: 2"
+msgstr "[skin.ini] 2K 轨道配置"
+
+msgid "[skin.ini] Keys: 3"
+msgstr "[skin.ini] 3K 轨道配置"
+
+msgid "[skin.ini] Keys: 4"
+msgstr "[skin.ini] 4K 轨道配置"
+
+msgid "[skin.ini] Keys: 5"
+msgstr "[skin.ini] 5K 轨道配置"
+
+msgid "[skin.ini] Keys: 6"
+msgstr "[skin.ini] 6K 轨道配置"
+
+msgid "[skin.ini] Keys: 7"
+msgstr "[skin.ini] 7K 轨道配置"
+
+msgid "[skin.ini] Keys: 8"
+msgstr "[skin.ini] 8K 轨道配置"
+
+msgid "[skin.ini] Keys: 9"
+msgstr "[skin.ini] 9K 轨道配置"
+
+msgid "[skin.ini] AnimationFramerate"
+msgstr "[skin.ini] 动画帧率"
+
+msgid "Cursor"
+msgstr "光标"
+
+msgid "Head"
+msgstr "光标主体"
+
+msgid "cursor.png"
+msgstr "光标贴图"
+
+msgid "[skin.ini] CursorCentre"
+msgstr "[skin.ini] 光标居中"
+
+msgid "[skin.ini] CursorExpand"
+msgstr "[skin.ini] 点击缩放"
+
+msgid "[skin.ini] CursorRotate"
+msgstr "[skin.ini] 光标旋转"
+
+msgid "Trail"
+msgstr "光标拖尾"
+
+msgid "cursortrail.png"
+msgstr "光标拖尾贴图"
+
+msgid "cursormiddle.png"
+msgstr "光标中心点"
+
+msgid "star2.png"
+msgstr "光标星尘粒子"
+
+msgid "[skin.ini] CursorTrailRotate"
+msgstr "[skin.ini] 光标拖尾旋转"
+
+msgid "cursor-smoke.png"
+msgstr "光标烟雾笔迹"
+
+msgid "Hitsounds"
+msgstr "打击音效"
+
+msgid "Normal"
+msgstr "基础音 (Normal)"
+
+msgid "Clap"
+msgstr "拍手 (Clap)"
+
+msgid "Finish"
+msgstr "重音 (Finish)"
+
+msgid "Whistle"
+msgstr "口哨 (Whistle)"
+
+msgid "Slider slide"
+msgstr "滑条滑动"
+
+msgid "Slider whistle"
+msgstr "滑条口哨"
+
+msgid "Soft"
+msgstr "轻柔 (Soft)"
+
+msgid "Drum"
+msgstr "鼓组 (Drum)"
+
+msgid "Spinner"
+msgstr "转盘"
+
+msgid "Bonus"
+msgstr "转盘加分"
+
+msgid "Spin"
+msgstr "转盘旋转"
+
+msgid "Nightcore beats"
+msgstr "Nightcore 节拍"
+
+msgid "Hat"
+msgstr "踩镲 (Hat)"
+
+msgid "Kick"
+msgstr "底鼓 (Kick)"
+
+msgid "osu!taiko specific"
+msgstr "osu!taiko 专属音效"
+
+msgid "Combo break"
+msgstr "断连音效"
+
+msgid "[skin.ini] CustomComboBurstSounds"
+msgstr "[skin.ini] 自定义连击爆发音效"
+
+msgid "[skin.ini] LayeredHitSounds"
+msgstr "[skin.ini] 叠加基础打击音"
+
+msgid "[skin.ini] SpinnerFrequencyModulate"
+msgstr "[skin.ini] 转盘音效随转速升调"
+
+msgid "Menu Sounds"
+msgstr "界面音效"
+
+msgid "Welcome to osu!"
+msgstr "欢迎语音 (Welcome)"
+
+msgid "See ya next time!"
+msgstr "退出语音 (See ya)"
+
+msgid "Menu play button"
+msgstr "主菜单 Play 按钮"
+
+msgid "Menu solo button"
+msgstr "主菜单单人按钮"
+
+msgid "Menu multi button"
+msgstr "主菜单多人按钮"
+
+msgid "Menu charts button"
+msgstr "主菜单榜单按钮"
+
+msgid "Menu edit button"
+msgstr "主菜单编辑按钮"
+
+msgid "Menu options button"
+msgstr "主菜单设置按钮"
+
+msgid "Menu exit button"
+msgstr "主菜单退出按钮"
+
+msgid "Menu osu!direct button"
+msgstr "主菜单 osu!direct 按钮"
+
+msgid "Menu back button"
+msgstr "菜单返回按钮"
+
+msgid "Applause"
+msgstr "结算欢呼掌声"
+
+msgid "Back button click"
+msgstr "返回按钮点击"
+
+msgid "Back button hover"
+msgstr "返回按钮悬停"
+
+msgid "Check off"
+msgstr "取消勾选"
+
+msgid "Check on"
+msgstr "勾选选项"
+
+msgid "Close tab"
+msgstr "关闭标签页"
+
+msgid "Short confirm"
+msgstr "短确认音"
+
+msgid "Short hover"
+msgstr "短悬停音"
+
+msgid "Menu cookie heartbeat"
+msgstr "主菜单大圆心跳音"
+
+msgid "Chat message send"
+msgstr "发送聊天消息"
+
+msgid "Text cursor move"
+msgstr "文本光标移动"
+
+msgid "Backspace"
+msgstr "退格删除"
+
+msgid "Typing sounds"
+msgstr "打字按键音"
+
+msgid "Multiplayer"
+msgstr "多人房间提示音"
+
+msgid "Menu back button (alt)"
+msgstr "菜单返回音（旧版）"
+
+msgid "Difficulty hover"
+msgstr "谱面难度悬停"
+
+msgid "Scene switch"
+msgstr "界面切换确认音"
+
+msgid "Metronome"
+msgstr "节拍器"
+
+msgid "Multiplayer skip"
+msgstr "多人模式跳过"
+
+msgid "Expand"
+msgstr "展开谱面集"
+
+msgid "Difficulty select"
+msgstr "选择谱面难度"
+
+msgid "Screenshot"
+msgstr "截图快门音"
+
+msgid "Slider bar"
+msgstr "设置滑块拖动音"
+
+msgid "Pause/fail screen"
+msgstr "暂停 / 失败界面"
+
+msgid "Fail sound"
+msgstr "失败音效"
+
+msgid "Pause music"
+msgstr "暂停背景音乐"
+
+msgid "Button hover"
+msgstr "暂停按钮悬停"
+
+msgid "Section pass/fail"
+msgstr "分段通过 / 失败"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Auto (System)"
+msgstr "跟随系统"
+
+msgid "Changes will take effect after relaunching the app."
+msgstr "更改将在重启软件后生效。"
+
+msgid "Failed to change setting."
+msgstr "修改设置失败。"
+
+msgid "Failed to save settings file."
+msgstr "保存设置文件失败。"
+
+msgid "The specified folder doesn't exist."
+msgstr "指定的文件夹不存在。"
+
+msgid "Make sure you're pointing to the osu! folder, not your skins folder."
+msgstr "请选择 osu! 根目录，而不是其中的 Skins 皮肤文件夹。"
+
+msgid "This version of osu! skin mixer doesn't support osu!lazer.\n\nThere are now experimental versions of osu! skin mixer with lazer support.\n\nYou can find them on the GitHub Releases page at: https://github.com/{0}/releases"
+msgstr "当前版本的 osu! skin mixer 不支持 osu!lazer。\n\n现已推出支持 osu!lazer 的实验版本。\n\n可前往 GitHub Releases 页面下载：https://github.com/{0}/releases"
+
+msgid "We couldn't find a 'Skins' folder in the specified folder, please make sure you're pointing to a valid osu! folder.\n\nIf you are struggling to find your osu! folder, open osu! and search for 'Open osu! folder' in the options menu."
+msgstr "在指定目录中未找到 'Skins' 文件夹，请确认你选择的是有效的 osu! 安装目录。\n\n如果找不到 osu! 目录，可打开 osu! 并在设置菜单中搜索“打开 osu! 文件夹”。"
+
+msgid "Failed to find setup for {0}"
+msgstr "未找到 {0} 的安装程序"
+
+msgid "We tried to update osu! skin mixer, but what we downloaded seems corrupted.\n\nYou might have to download the update manually. Sorry!"
+msgstr "尝试更新 osu! skin mixer 时发现下载的文件已损坏。\n\n请尝试手动前往官网下载更新，抱歉！"
+
+msgid "{0}\n\nPlease report this error and attach logs."
+msgstr "{0}\n\n请反馈此错误并附上日志文件。"
+
+msgid "Something went wrong..."
+msgstr "出错了..."
+
+msgid "Skin was created:"
+msgstr "已创建皮肤："
+
+msgid "Skin was modified:"
+msgstr "已修改皮肤："
+
+msgid "Skin was deleted:"
+msgstr "已删除皮肤："
+
+msgid "Logs were saved. Opening folder..."
+msgstr "日志已保存，正在打开文件夹..."
+
+msgid "Debug logging enabled.\nPress Ctrl+Shift+L again to save logs."
+msgstr "已启用调试日志记录。\n再次按下 Ctrl+Shift+L 可保存日志。"
+
+msgid "Failed to check for updates."
+msgstr "检查更新失败。"
+
+msgid "Failed to download update.\nPlease report this error."
+msgstr "下载更新失败。\n请反馈此错误。"
+
+msgid "Update to {0}"
+msgstr "更新至 {0}"
+
+msgid "Failed to clean up temporary files: {0}"
+msgstr "清理临时文件失败：{0}"
+
+msgid "Failed to load scene."
+msgstr "加载主场景失败。"
+
+msgid "Menu"
+msgstr "主菜单"
+
+msgid "You're out of luck!"
+msgstr "暂时没有可用的皮肤！"
+
+msgid "Skin mixer"
+msgstr "皮肤混合器"
+
+msgid "Randomized skin options"
+msgstr "已随机搭配皮肤选项"
+
+msgid "Skin manager"
+msgstr "皮肤管理"
+
+msgid "Skin info"
+msgstr "皮肤详情"
+
+msgid "Beatmap skins"
+msgstr "谱面皮肤"
+
+msgid "Skin modifier"
+msgstr "皮肤修改器"
+
+msgid "Modifying: {0}"
+msgstr "正在修改：{0}"
+
+msgid "Modifying {0} skins"
+msgstr "正在修改 {0} 个皮肤"
+
+msgid "Audio"
+msgstr "音频"
+
+msgid " (animatable)"
+msgstr "（支持动画）"
+
+msgid "[{0}]\n{1}:"
+msgstr "[{0}]\n{1}:"
+
+msgid "Copy entire section where:\n\n[{0}]\n{1}: {2}"
+msgstr "复制包含以下配置的整个分段：\n\n[{0}]\n{1}: {2}"
+
+msgid "Various skins"
+msgstr "多个皮肤"
+
+msgid "Unchanged"
+msgstr "保持不变"
+
+msgid "Blank file"
+msgstr "空白文件"
+
+msgid "Playing: "
+msgstr "正在播放："
+
+msgid "This skin doesn't have these sounds."
+msgstr "该皮肤不包含这些音效。"
+
+msgid "This skin doesn't have this sound."
+msgstr "该皮肤不包含此音效。"
+
+msgid "Playing: {0}"
+msgstr "正在播放：{0}"
+
+msgid "Override colours for \"{0}\""
+msgstr "覆盖“{0}”的连击颜色"
+
+msgid "Override colour for \"{0}\""
+msgstr "覆盖“{0}”的光标颜色"
+
+msgid "    Unhide from osu!"
+msgstr "    取消在 osu! 中隐藏"
+
+msgid "{0} skins selected"
+msgstr "已选择 {0} 个皮肤"
+
+msgid "    Toggle hidden state"
+msgstr "    切换隐藏状态"
+
+msgid " (copy)"
+msgstr " (副本)"
+
+msgid "{0} (copy)"
+msgstr "{0} (副本)"
+
+msgid "A skin with this name already exists."
+msgstr "已存在同名皮肤。"
+
+msgid "That doesn't seem right..."
+msgstr "路径似乎不太对..."
+
+msgid "Choose a suffix for the new skins"
+msgstr "设置新皮肤的名称后缀"
+
+msgid "Invalid characters in skin name."
+msgstr "皮肤名称包含无效字符。"
+
+msgid "Skin name cannot be empty."
+msgstr "皮肤名称不能为空。"
+
+msgid "Skin name suffix cannot be empty."
+msgstr "皮肤名称后缀不能为空。"
+
+msgid "New skin name cannot be the same as the original skin."
+msgstr "新皮肤名称不能与原皮肤相同。"
+
+msgid "A skin with this name already exists. Choose a different name."
+msgstr "已存在同名皮肤，请更换其他名称。"
+
+msgid "Skin with this name already exists and will be replaced."
+msgstr "已存在同名皮肤，继续操作将会覆盖它。"
+
+msgid "One or more skin names already exist. Choose a different suffix."
+msgstr "一个或多个目标皮肤名称已存在，请更换其他后缀。"
+
+msgid "Some skins will be replaced due to conflicting skin names."
+msgstr "部分同名皮肤将被覆盖。"
+
+msgid "Right click for options..."
+msgstr "右键点击查看更多选项..."
+
+msgid "You don't seem to have that skin downloaded."
+msgstr "你似乎尚未下载该皮肤。"
+
+msgid "Last modified: {0}"
+msgstr "最后修改：{0}"
+
+msgid "No credited skins."
+msgstr "暂无皮肤来源记录。"
+
+msgid "Credited skins:"
+msgstr "皮肤元素来源："
+
+msgid "Skin mix: {0}"
+msgstr "混合生成 {0}"
+
+msgid "Modify {0}"
+msgstr "修改 {0}"
+
+msgid "Delete {0}"
+msgstr "删除 {0}"
+
+msgid "Duplicate {0}"
+msgstr "复制 {0}"
+
+msgid "Hide {0}"
+msgstr "隐藏 {0}"
+
+msgid "Unhide {0}"
+msgstr "取消隐藏 {0}"
+
+msgid "Export {0}"
+msgstr "导出 {0}"
+
+msgid "Just now"
+msgstr "刚刚"
+
+msgid "{0} second ago"
+msgstr "{0} 秒前"
+
+msgid "{0} seconds ago"
+msgstr "{0} 秒前"
+
+msgid "{0} minute ago"
+msgstr "{0} 分钟前"
+
+msgid "{0} minutes ago"
+msgstr "{0} 分钟前"
+
+msgid "{0} hour ago"
+msgstr "{0} 小时前"
+
+msgid "{0} hours ago"
+msgstr "{0} 小时前"
+
+msgid "{0} day ago"
+msgstr "{0} 天前"
+
+msgid "{0} days ago"
+msgstr "{0} 天前"
+
+msgid "{0} week ago"
+msgstr "{0} 周前"
+
+msgid "{0} weeks ago"
+msgstr "{0} 周前"
+
+msgid "{0} month ago"
+msgstr "{0} 个月前"
+
+msgid "{0} months ago"
+msgstr "{0} 个月前"
+
+msgid "{0} year ago"
+msgstr "{0} 年前"
+
+msgid "{0} years ago"
+msgstr "{0} 年前"
+
+msgid "Failed to load {0}/skin.ini"
+msgstr "加载 {0}/skin.ini 失败"
+
+msgid "Failed to load {0}/Skin.ini"
+msgstr "加载 {0}/Skin.ini 失败"
+
+msgid "Couldn't load incorrectly formatted skin credits file: {0}/{1}"
+msgstr "无法加载格式错误的皮肤来源记录文件：{0}/{1}"
+
+msgid "Writing changes..."
+msgstr "正在写入更改..."
+
+msgid "Copying: {0}"
+msgstr "正在复制：{0}"
+
+msgid "New skin not set."
+msgstr "未设置新皮肤。"
+
+msgid "Destination path is not in the skins folder."
+msgstr "目标路径不在皮肤文件夹内。"
+
+msgid "Failed to generate credits file for {0}. The skin was still created successfully, don't worry."
+msgstr "未能为 {0} 生成来源记录文件，但皮肤本身已成功创建，请放心。"
+
+msgid "Failed to generate at least one credits file. The skins was still created successfully, don't worry."
+msgstr "至少有一个皮肤未能生成来源记录文件，但皮肤修改均已完成，请放心。"
+
+msgid "osu! executable not found at {0}"
+msgstr "未在以下路径找到 osu! 主程序：{0}"
+
+msgid "Format chunk missing."
+msgstr "音频文件缺少格式数据块 (fmt chunk)。"

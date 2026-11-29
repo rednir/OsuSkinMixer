@@ -6,7 +6,7 @@ using OsuSkinMixer.Statics;
 
 public partial class SkinManager : StackScene
 {
-    public override string Title => "Skin manager";
+    public override string Title => Tr("Skin manager");
 
     private PackedScene SkinInfoScene;
 

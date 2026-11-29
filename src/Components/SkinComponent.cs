@@ -102,10 +102,22 @@ public partial class SkinComponent : HBoxContainer
             SetValues();
     }
 
+    public override void _Notification(int what)
+    {
+        base._Notification(what);
+
+        if (what == NotificationTranslationChanged && Button != null && Skin != null)
+            Button.TooltipText = $"{Skin.Name}\n{Tr("Right click for options...")}";
+    }
+
     public void SetValues()
     {
+        NameLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+        if (AuthorLabel != null)
+            AuthorLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+
         NameLabel.SetDeferred(Label.PropertyName.Text, Skin.Name);
-        Button.SetDeferred(Button.PropertyName.TooltipText, $"{Skin.Name}\nRight click for options...");
+        Button.SetDeferred(Button.PropertyName.TooltipText, $"{Skin.Name}\n{Tr("Right click for options...")}");
         CheckBox.SetDeferred(CheckBox.PropertyName.Visible, CheckBoxVisible);
         PreviewButton?.SetDeferred(Button.PropertyName.Visible, PreviewButtonVisible);
         SetCreditPercentageLabelText();
@@ -129,7 +141,7 @@ public partial class SkinComponent : HBoxContainer
         {
             if (Skin?.Directory is null)
             {
-                Settings.PushToast("You don't seem to have that skin downloaded.");
+                Settings.PushToast(Tr("You don't seem to have that skin downloaded."));
                 return;
             }
 
@@ -148,7 +160,7 @@ public partial class SkinComponent : HBoxContainer
         {
             if (Skin?.Directory is null)
             {
-                Settings.PushToast("You don't seem to have that skin downloaded.");
+                Settings.PushToast(Tr("You don't seem to have that skin downloaded."));
                 return;
             }
 

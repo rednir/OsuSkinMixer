@@ -7,6 +7,7 @@ using OsuSkinMixer.Statics;
 public partial class SettingsPopup : Popup
 {
     private Button UpdateButton;
+    private OptionButton LanguageOptionButton;
     private CheckButton AutoUpdateButton;
     private CheckButton UseCompactSkinSelectorButton;
     private CheckButton NotifyOnSkinFolderChangeButton;
@@ -27,6 +28,7 @@ public partial class SettingsPopup : Popup
         engineOverrides.Load(Settings.EngineOverridesFilePath);
 
         UpdateButton = GetNode<Button>("%UpdateButton");
+        LanguageOptionButton = GetNode<OptionButton>("%LanguageOptionButton");
         AutoUpdateButton = GetNode<CheckButton>("%AutoUpdateButton");
         UseCompactSkinSelectorButton = GetNode<CheckButton>("%UseCompactSkinSelectorButton");
         NotifyOnSkinFolderChangeButton = GetNode<CheckButton>("%NotifyOnSkinFolderChangeButton");
@@ -41,6 +43,21 @@ public partial class SettingsPopup : Popup
 
         AutoUpdateButton.Disabled = OS.GetName() != "Windows";
         AutoUpdateButton.ButtonPressed = Settings.Content.AutoUpdate;
+
+        LanguageOptionButton.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+        LanguageOptionButton.GetPopup().AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+        LanguageOptionButton.Clear();
+        LanguageOptionButton.AddItem(Tr("Auto (System)"), 0);
+        LanguageOptionButton.AddItem("简体中文", 1);
+        LanguageOptionButton.AddItem("English", 2);
+        LanguageOptionButton.Selected = Settings.Content.Language switch
+        {
+            Localisation.LANG_ZH_CN => 1,
+            Localisation.LANG_EN => 2,
+            _ => 0,
+        };
+        LanguageOptionButton.ItemSelected += OnLanguageSelected;
+
         UseCompactSkinSelectorButton.ButtonPressed = Settings.Content.UseCompactSkinSelector;
         NotifyOnSkinFolderChangeButton.ButtonPressed = Settings.Content.NotifyOnSkinFolderChange;
         DisableHiDpiScalingButton.ButtonPressed = !(bool)engineOverrides.GetValue("display", "window/dpi/allow_hidpi", true);
@@ -58,9 +75,29 @@ public partial class SettingsPopup : Popup
         OpenLogsButton.Pressed += () => Tools.ShellOpenFile(ProjectSettings.GlobalizePath("user://"));
     }
 
+    public override void _Notification(int what)
+    {
+        base._Notification(what);
+
+        if (what == NotificationTranslationChanged && LanguageOptionButton != null)
+            LanguageOptionButton.SetItemText(0, Tr("Auto (System)"));
+    }
+
     public void ShowUpdateButton()
     {
         UpdateButton.SetDeferred("visible", true);
+    }
+
+    private void OnLanguageSelected(long index)
+    {
+        Settings.Content.Language = index switch
+        {
+            1 => Localisation.LANG_ZH_CN,
+            2 => Localisation.LANG_EN,
+            _ => Localisation.LANG_AUTO,
+        };
+        Settings.Save();
+        Localisation.ApplyLocale();
     }
 
     private void UseCompactSkinSelectorButtonPressed()
@@ -84,7 +121,7 @@ public partial class SettingsPopup : Popup
         config.SetValue("display", "window/dpi/allow_hidpi", !DisableHiDpiScalingButton.ButtonPressed);
         Error err = config.Save(path);
 
-        Settings.PushToast(err == Error.Ok ? "Changes will take effect after relaunching the app." : "Failed to change setting.");
+        Settings.PushToast(err == Error.Ok ? Tr("Changes will take effect after relaunching the app.") : Tr("Failed to change setting."));
         Out();
     }
 

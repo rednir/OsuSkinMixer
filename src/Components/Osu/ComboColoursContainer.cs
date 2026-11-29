@@ -54,7 +54,16 @@ public partial class ComboColoursContainer : HBoxContainer
 		ResetButton.Pressed += OnResetButtonPressed;
 		AddButton.Pressed += OnAddButtonPressed;
 
-		EnableOverrideLabel.Text = $"Override colours for \"{Skin.Name}\"";
+		EnableOverrideLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+		EnableOverrideLabel.Text = string.Format(Tr("Override colours for \"{0}\""), Skin.Name);
+	}
+
+	public override void _Notification(int what)
+	{
+		base._Notification(what);
+
+		if (what == NotificationTranslationChanged && EnableOverrideLabel != null && Skin != null)
+			EnableOverrideLabel.Text = string.Format(Tr("Override colours for \"{0}\""), Skin.Name);
 	}
 
 	public void Reset()

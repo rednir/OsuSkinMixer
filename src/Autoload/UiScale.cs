@@ -16,6 +16,8 @@ public partial class UiScale : Node
 
     public override void _Ready()
     {
+        Localisation.InitialiseEarly();
+
         ConfigFile config = new();
         config.Load(Settings.EngineOverridesFilePath);
 

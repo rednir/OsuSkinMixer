@@ -107,7 +107,7 @@ public static partial class Settings
         }
         catch (Exception ex)
         {
-            PushException(new IOException("Failed to save settings file.", ex));
+            PushException(new IOException(Localisation.Tr("Failed to save settings file."), ex));
         }
     }
 
@@ -115,25 +115,25 @@ public static partial class Settings
     {
         if (!Directory.Exists(path))
         {
-            error = "The specified folder doesn't exist.";
+            error = Localisation.Tr("The specified folder doesn't exist.");
             return false;
         }
 
         if (path.EndsWith("Skins") || path.EndsWith("Skins/") || path.EndsWith("Skins\\"))
         {
-            error = "Make sure you're pointing to the osu! folder, not your skins folder.";
+            error = Localisation.Tr("Make sure you're pointing to the osu! folder, not your skins folder.");
             return false;
         }
 
         if (File.Exists($"{path}/client.realm"))
         {
-            error = $"This version of osu! skin mixer doesn't support osu!lazer.\n\nThere are now experimental versions of osu! skin mixer with lazer support.\n\nYou can find them on the GitHub Releases page at: https://github.com/{GITHUB_REPO_PATH}/releases";
+            error = string.Format(Localisation.Tr("This version of osu! skin mixer doesn't support osu!lazer.\n\nThere are now experimental versions of osu! skin mixer with lazer support.\n\nYou can find them on the GitHub Releases page at: https://github.com/{0}/releases"), GITHUB_REPO_PATH);
             return false;
         }
 
         if (!Directory.Exists($"{path}/Skins"))
         {
-            error = "We couldn't find a 'Skins' folder in the specified folder, please make sure you're pointing to a valid osu! folder.\n\nIf you are struggling to find your osu! folder, open osu! and search for 'Open osu! folder' in the options menu.";
+            error = Localisation.Tr("We couldn't find a 'Skins' folder in the specified folder, please make sure you're pointing to a valid osu! folder.\n\nIf you are struggling to find your osu! folder, open osu! and search for 'Open osu! folder' in the options menu.");
             return false;
         }
 
@@ -168,7 +168,7 @@ public static partial class Settings
 
         if (githubAsset == null)
         {
-            PushException(new FileNotFoundException($"Failed to find setup for {release.TagName}"));
+            PushException(new FileNotFoundException(string.Format(Localisation.Tr("Failed to find setup for {0}"), release.TagName)));
             return;
         }
 
@@ -181,7 +181,7 @@ public static partial class Settings
         string checksum = ComputeSHA256OfFile(installerPath);
         if (checksum != githubAsset?.Digest)
         {
-            PushToast("We tried to update osu! skin mixer, but what we downloaded seems corrupted.\n\nYou might have to download the update manually. Sorry!");
+            PushToast(Localisation.Tr("We tried to update osu! skin mixer, but what we downloaded seems corrupted.\n\nYou might have to download the update manually. Sorry!"));
             File.Delete(installerPath);
             return;
         }

@@ -3,6 +3,7 @@ namespace OsuSkinMixer.Utils;
 using System.IO;
 using OsuSkinMixer.Models;
 using OsuSkinMixer.Statics;
+using static OsuSkinMixer.Statics.Localisation;
 
 /// <summary>Provides methods to create and import a new skin from a list of <see cref="SkinOption"/>.</summary>
 public class SkinMixerMachine : SkinMachine
@@ -14,7 +15,7 @@ public class SkinMixerMachine : SkinMachine
     public void SetNewSkin(string name)
     {
         if (string.IsNullOrWhiteSpace(name))
-            throw new InvalidOperationException("Skin name cannot be empty.");
+            throw new InvalidOperationException(Tr("Skin name cannot be empty."));
 
         NewSkin = new OsuSkin(name, Directory.CreateDirectory($"{Path.GetTempPath()}/{WORKING_DIR_NAME}"));
     }
@@ -22,7 +23,7 @@ public class SkinMixerMachine : SkinMachine
     protected override void PopulateTasks()
     {
         if (NewSkin == null)
-            throw new InvalidOperationException("New skin not set.");
+            throw new InvalidOperationException(Tr("New skin not set."));
 
         var flattenedOptions = FlattenedBottomLevelOptions;
         foreach (var option in flattenedOptions)
@@ -60,7 +61,7 @@ public class SkinMixerMachine : SkinMachine
         Log($"Copying working folder to '{dirDestPath}'");
 
         if (!IsInSkinsFolder(dirDestPath))
-            throw new InvalidOperationException("Destination path is not in the skins folder.");
+            throw new InvalidOperationException(Tr("Destination path is not in the skins folder."));
 
         // Also replace the skin in the hidden skins folder to avoid duplicate names.
         if (Directory.Exists($"{Settings.HiddenSkinsFolderPath}/{NewSkin.Name}"))
@@ -87,7 +88,7 @@ public class SkinMixerMachine : SkinMachine
         }
         catch (Exception e)
         {
-            Settings.PushException(new InvalidOperationException($"Failed to generate credits file for {NewSkin.Name}. The skin was still created successfully, don't worry.", e));
+            Settings.PushException(new InvalidOperationException(string.Format(Tr("Failed to generate credits file for {0}. The skin was still created successfully, don't worry."), NewSkin.Name), e));
         }
 
         OsuData.AddSkin(NewSkin);

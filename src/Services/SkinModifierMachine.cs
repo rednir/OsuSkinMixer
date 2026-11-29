@@ -6,6 +6,7 @@ using SixLabors.ImageSharp.Processing;
 using SixLabors.ImageSharp.PixelFormats;
 using OsuSkinMixer.Models;
 using OsuSkinMixer.Statics;
+using static OsuSkinMixer.Statics.Localisation;
 using OsuSkinMixer.Components;
 using System.Runtime.Serialization;
 
@@ -95,7 +96,7 @@ public class SkinModifierMachine : SkinMachine
             }
             catch (Exception e)
             {
-                Settings.PushException(new InvalidOperationException($"Failed to generate at least one credits file. The skins was still created successfully, don't worry.", e));
+                Settings.PushException(new InvalidOperationException(Tr("Failed to generate at least one credits file. The skins was still created successfully, don't worry."), e));
             }
 
             OsuData.InvokeSkinModified(skin);
