@@ -1,0 +1,3 @@
+*.tscn text eol=lf
+*.tres text eol=lf
+*.po text eol=lf

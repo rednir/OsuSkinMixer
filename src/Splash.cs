@@ -89,7 +89,7 @@ public partial class Splash : Control
             catch (Exception e)
             {
                 GD.PrintErr(e);
-                Toast.Push($"Failed to clean up temporary files: {e.Message}");
+                Toast.Push(string.Format(Tr("Failed to clean up temporary files: {0}"), e.Message));
                 Task.Delay(3000).Wait();
             }
 
@@ -147,7 +147,7 @@ public partial class Splash : Control
 
         if (animationName == "out" && GetTree().ChangeSceneToFile("res://src/Main.tscn") != Error.Ok)
         {
-            ExceptionTextEdit.Text = "Failed to load scene.";
+            ExceptionTextEdit.Text = Tr("Failed to load scene.");
             ExceptionPopup.In();
         }
     }

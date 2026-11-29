@@ -48,7 +48,7 @@ public partial class SkinNamePopup : Popup
     public override void In()
     {
         base.In();
-        TitleLabel.Text = SuffixMode ? "Choose a suffix for the new skins" : "Name your skin";
+        TitleLabel.Text = SuffixMode ? Tr("Choose a suffix for the new skins") : Tr("Name your skin");
         LineEdit.GrabFocus();
         LineEdit.SelectAll();
         OnTextChanged(LineEdit.Text);
@@ -68,31 +68,31 @@ public partial class SkinNamePopup : Popup
         if (text.Any(c => Path.GetInvalidFileNameChars().Contains(c)) || text == "." || text == "..")
         {
             ConfirmButton.Disabled = true;
-            WarningLabel.Text = "Invalid characters in skin name.";
+            WarningLabel.Text = Tr("Invalid characters in skin name.");
         }
         else if (string.IsNullOrWhiteSpace(text))
         {
             ConfirmButton.Disabled = true;
-            WarningLabel.Text = !SuffixMode ? "Skin name cannot be empty." : "Skin name suffix cannot be empty.";
+            WarningLabel.Text = !SuffixMode ? Tr("Skin name cannot be empty.") : Tr("Skin name suffix cannot be empty.");
         }
         else if (!SuffixMode && SkinNames != null && string.Equals(SkinNames.FirstOrDefault(), text, StringComparison.OrdinalIgnoreCase))
         {
             ConfirmButton.Disabled = true;
-            WarningLabel.Text = "New skin name cannot be the same as the original skin.";
+            WarningLabel.Text = Tr("New skin name cannot be the same as the original skin.");
         }
         else if (!SuffixMode && OsuData.Skins.Any(s => string.Equals(s.Name, text, StringComparison.OrdinalIgnoreCase)))
         {
             ConfirmButton.Disabled = RejectNameConflicts;
             WarningLabel.Text = RejectNameConflicts
-                ? "A skin with this name already exists. Choose a different name."
-                : "Skin with this name already exists and will be replaced.";
+                ? Tr("A skin with this name already exists. Choose a different name.")
+                : Tr("Skin with this name already exists and will be replaced.");
         }
         else if (CheckForSuffixConflicts(text))
         {
             ConfirmButton.Disabled = RejectNameConflicts;
             WarningLabel.Text = RejectNameConflicts
-                ? "One or more skin names already exist. Choose a different suffix."
-                : "Some skins will be replaced due to conflicting skin names.";
+                ? Tr("One or more skin names already exist. Choose a different suffix.")
+                : Tr("Some skins will be replaced due to conflicting skin names.");
         }
         else
         {

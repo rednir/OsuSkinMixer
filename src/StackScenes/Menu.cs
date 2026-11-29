@@ -5,7 +5,7 @@ using OsuSkinMixer.Statics;
 
 public partial class Menu : StackScene
 {
-    public override string Title => "Menu";
+    public override string Title => Tr("Menu");
 
     private PackedScene SkinMixerScene;
     private PackedScene SkinModifierSkinSelectScene;
@@ -52,7 +52,7 @@ public partial class Menu : StackScene
     {
         if (OsuData.Skins.Length == 0)
         {
-            EmitSignal(SignalName.ToastPushed, "You're out of luck!");
+            EmitSignal(SignalName.ToastPushed, Tr("You're out of luck!"));
             return;
         }
 

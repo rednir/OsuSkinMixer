@@ -56,5 +56,8 @@ public static partial class Settings
         [JsonPropertyName("skins_folder")]
         [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
         public string SkinsFolder { get; set; }
+
+        [JsonPropertyName("language")]
+        public string Language { get; set; } = Localisation.LANG_AUTO;
     }
 }

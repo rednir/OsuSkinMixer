@@ -92,12 +92,12 @@ public partial class ManageSkinPopup : Popup
         if (_skins.Length == 1)
         {
             TitleLabel.Text = _skins[0].Name;
-            HideButton.Text = _skins[0].Hidden ? "    Unhide from osu!" : "    Hide from osu!";
+            HideButton.Text = _skins[0].Hidden ? Tr("    Unhide from osu!") : Tr("    Hide from osu!");
             return;
         }
 
-        TitleLabel.Text = $"{_skins.Length} skins selected";
-        HideButton.Text = "    Toggle hidden state";
+        TitleLabel.Text = string.Format(Tr("{0} skins selected"), _skins.Length);
+        HideButton.Text = Tr("    Toggle hidden state");
     }
 
     public void OnOpenInOsuButtonPressed()
@@ -214,13 +214,13 @@ public partial class ManageSkinPopup : Popup
 
         if (_skins.Length > 1)
         {
-            SkinNamePopup.LineEditText = " (copy)";
+            SkinNamePopup.LineEditText = Tr(" (copy)");
             SkinNamePopup.SkinNames = _skins.Select(s => s.Name).ToArray();
             SkinNamePopup.SuffixMode = true;
         }
         else
         {
-            SkinNamePopup.LineEditText = $"{_skins[0].Name} (copy)";
+            SkinNamePopup.LineEditText = string.Format(Tr("{0} (copy)"), _skins[0].Name);
             SkinNamePopup.SkinNames = new string[] { _skins[0].Name };
             SkinNamePopup.SuffixMode = false;
         }
@@ -272,7 +272,7 @@ public partial class ManageSkinPopup : Popup
         string targetPath = Path.Combine(skin.Directory.Parent.FullName, newName);
 
         if (OsuData.Skins.Any(s => !ReferenceEquals(s, skin) && string.Equals(s.Name, newName, StringComparison.OrdinalIgnoreCase)) || Directory.Exists(targetPath))
-            throw new IOException("A skin with this name already exists.");
+            throw new IOException(Localisation.Tr("A skin with this name already exists."));
 
         OsuData.RemoveSkin(skin);
         try

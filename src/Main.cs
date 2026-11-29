@@ -50,9 +50,12 @@ public partial class Main : Control
     private IEnumerable<OsuSkin> SkinModifyRequestedSkins { get; set; }
 
     private int _closeRequestCount;
+    private string _updateReleaseTag;
 
     public override void _Ready()
     {
+        Localisation.ApplyLocale();
+
         MenuScene = GD.Load<PackedScene>("res://src/StackScenes/Menu.tscn");
         SkinInfoScene = GD.Load<PackedScene>("res://src/StackScenes/SkinInfo.tscn");
         SkinModiferModificationSelectScene = GD.Load<PackedScene>("res://src/StackScenes/SkinModifierModificationSelect.tscn");
@@ -75,6 +78,8 @@ public partial class Main : Control
         Toast = GetNode<Toast>("%Toast");
         VersionLabel = GetNode<Label>("%VersionLabel");
 
+        VersionLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+        TitleLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
         VersionLabel.Text = Settings.VERSION;
 
         ScenesAnimationPlayer.AnimationFinished += OnScenesAnimationPlayerFinished;
@@ -86,7 +91,7 @@ public partial class Main : Control
 
         Settings.ExceptionPushed += e =>
         {
-            OkPopup.SetValues($"{e.Message}\n\nPlease report this error and attach logs.", "Something went wrong...");
+            OkPopup.SetValues(string.Format(Tr("{0}\n\nPlease report this error and attach logs."), e.Message), Tr("Something went wrong..."));
             OkPopup.In();
         };
 
@@ -96,9 +101,9 @@ public partial class Main : Control
         };
 
         OsuData.AllSkinsLoaded += PopAllScenes;
-        OsuData.SkinAdded += s => OnSkinFolderContentsChange($"Skin was created:", s);
-        OsuData.SkinModified += s => OnSkinFolderContentsChange($"Skin was modified:", s);
-        OsuData.SkinRemoved += s => OnSkinFolderContentsChange($"Skin was deleted:", s);
+        OsuData.SkinAdded += s => OnSkinFolderContentsChange("Skin was created:", s);
+        OsuData.SkinModified += s => OnSkinFolderContentsChange("Skin was modified:", s);
+        OsuData.SkinRemoved += s => OnSkinFolderContentsChange("Skin was deleted:", s);
         OsuData.SkinInfoRequested += s => SkinInfoRequestedSkins = s;
         OsuData.SkinModifyRequested += s => SkinModifyRequestedSkins = s;
 
@@ -112,6 +117,15 @@ public partial class Main : Control
 
     public override void _Notification(int what)
     {
+        if (what == NotificationTranslationChanged)
+        {
+            if (TitleLabel != null)
+                TitleLabel.Text = SceneStack.Count > 0 ? (SceneStack.Peek()?.Title ?? "osu! skin mixer") : "osu! skin mixer";
+
+            if (SettingsButton != null && !string.IsNullOrEmpty(_updateReleaseTag))
+                SettingsButton.Text = string.Format(Tr("Update to {0}"), _updateReleaseTag);
+        }
+
 		if (what == NotificationApplicationFocusIn)
 		{
 			GetTree().Paused = false;
@@ -181,12 +195,12 @@ public partial class Main : Control
             if (Settings.IsLoggingToFile)
             {
                 Settings.StopLoggingToFile();
-                Toast.Push("Logs were saved. Opening folder...");
+                Toast.Push(Tr("Logs were saved. Opening folder..."));
             }
             else
             {
                 Settings.StartLoggingToFile();
-                Toast.Push("Debug logging enabled.\nPress Ctrl+Shift+L again to save logs.");
+                Toast.Push(Tr("Debug logging enabled.\nPress Ctrl+Shift+L again to save logs."));
             }
         }
     }
@@ -269,7 +283,7 @@ public partial class Main : Control
         if (!Settings.Content.NotifyOnSkinFolderChange)
             return;
 
-        Toast.Push($"{message}\n{skin.Name}");
+        Toast.Push($"{Tr(message)}\n{skin.Name}");
     }
 
     private void ClearTrash()
@@ -295,7 +309,7 @@ public partial class Main : Control
             if (t.IsFaulted)
             {
                 GD.PrintErr(t.Exception);
-                Toast.Push("Failed to check for updates.");
+                Toast.Push(Tr("Failed to check for updates."));
             }
 
             GithubRelease release = t.Result;
@@ -315,7 +329,7 @@ public partial class Main : Control
                 if (t.IsFaulted)
                 {
                     GD.PrintErr(t.Exception);
-                    Toast.Push("Failed to download update.\nPlease report this error.");
+                    Toast.Push(Tr("Failed to download update.\nPlease report this error."));
                 }
 
                 UpdateAvailable(release);
@@ -327,8 +341,9 @@ public partial class Main : Control
 
     private void UpdateAvailable(GithubRelease release)
     {
+        _updateReleaseTag = release.TagName;
         UpdateAnimationPlayer.CallDeferred(AnimationPlayer.MethodName.Play, "available");
-        SettingsButton.SetDeferred(Button.PropertyName.Text, $"Update to {release.TagName}");
+        SettingsButton.SetDeferred(Button.PropertyName.Text, string.Format(Tr("Update to {0}"), release.TagName));
         SettingsPopup.ShowUpdateButton();
     }
 }

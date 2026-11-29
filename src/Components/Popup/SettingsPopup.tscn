@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://bimdldtywn6nm"]
+[gd_scene load_steps=13 format=3 uid="uid://bimdldtywn6nm"]
 
 [ext_resource type="Script" uid="uid://7xc0p27tlbt3" path="res://src/Components/Popup/SettingsPopup.cs" id="1_0q4fj"]
 [ext_resource type="Theme" uid="uid://8t4xh5nel3pn" path="res://src/Styles/Theme.tres" id="1_dq35g"]
@@ -9,6 +9,39 @@
 [ext_resource type="AudioStream" uid="uid://b4p8a188l28ag" path="res://assets/notch-tick.wav" id="6_cuknw"]
 [ext_resource type="PackedScene" uid="uid://dsqt38xklnsr1" path="res://src/Components/Buttons/OutlineButton.tscn" id="6_nnavm"]
 [ext_resource type="PackedScene" uid="uid://r28lp1qj0ucs" path="res://src/Components/Popup/Generic/LoadingPopup.tscn" id="7_x536e"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lang_normal"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.388235, 0.231373, 0.282353, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lang_hover"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.45098, 0.27451, 0.333333, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lang_pressed"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.321569, 0.192157, 0.235294, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
 
 [node name="SettingsPopup" type="Control"]
 visible = false
@@ -40,6 +73,30 @@ unique_name_in_owner = true
 visible = false
 layout_mode = 2
 text = "Install latest update"
+
+[node name="LanguageContainer" type="HBoxContainer" parent="Popup/CanvasLayer/ScrollContainer/VBoxContainer/ContentPanelContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="LanguageLabel" type="Label" parent="Popup/CanvasLayer/ScrollContainer/VBoxContainer/ContentPanelContainer/VBoxContainer/LanguageContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+text = "Language"
+
+[node name="LanguageOptionButton" type="OptionButton" parent="Popup/CanvasLayer/ScrollContainer/VBoxContainer/ContentPanelContainer/VBoxContainer/LanguageContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(165, 34)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.847059, 0.894118, 1)
+theme_override_colors/font_focus_color = Color(1, 0.847059, 0.894118, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.847059, 0.894118, 1)
+theme_override_colors/font_hover_color = Color(1, 0.847059, 0.894118, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_lang_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_lang_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lang_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_lang_hover")
+alignment = 1
 
 [node name="AutoUpdateButton" type="CheckButton" parent="Popup/CanvasLayer/ScrollContainer/VBoxContainer/ContentPanelContainer/VBoxContainer"]
 unique_name_in_owner = true

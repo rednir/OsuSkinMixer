@@ -43,7 +43,7 @@ public partial class SetupPopup : Popup
         if (!Settings.TrySetOsuFolder(LineEdit.Text, out string error))
         {
             DoneButton.SetDeferred(Button.PropertyName.Disabled, false);
-            OkPopup.SetValues(error, "That doesn't seem right...");
+            OkPopup.SetValues(error, Tr("That doesn't seem right..."));
             OkPopup.In();
             return;
         }

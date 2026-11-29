@@ -1,9 +1,19 @@
 namespace OsuSkinMixer.Models;
 
+using static OsuSkinMixer.Statics.Localisation;
+
 /// <summary>Base class for all skin options.</summary>
 public abstract class SkinOption
 {
-    public virtual string Name { get; set; }
+    private string _name;
+
+    public virtual string Name
+    {
+        get => Tr(_name);
+        set => _name = value;
+    }
+
+    public string RawName => _name;
 
     public SkinOptionValue Value { get; set; }
 

@@ -6,7 +6,7 @@ using OsuSkinMixer.Statics;
 
 public partial class SkinInfo : StackScene
 {
-    public override string Title => "Skin info";
+    public override string Title => Tr("Skin info");
 
     public IEnumerable<OsuSkin> Skins { get; set; }
 

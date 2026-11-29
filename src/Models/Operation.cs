@@ -2,6 +2,7 @@ namespace OsuSkinMixer.Models;
 
 using System.Text.Json.Serialization;
 using OsuSkinMixer.Statics;
+using static OsuSkinMixer.Statics.Localisation;
 
 /// <summary>
 /// A class that represents an operation to be peformed to a single skin.
@@ -41,7 +42,17 @@ public class Operation
     public OsuSkin TargetSkin { get; }
 
     [JsonIgnore]
-    public string Description => $"{Type} {TargetSkinName}";
+    public string Description => Type switch
+    {
+        OperationType.SkinMixer => string.Format(Tr("Skin mix: {0}"), TargetSkinName),
+        OperationType.SkinModifier => string.Format(Tr("Modify {0}"), TargetSkinName),
+        OperationType.Delete => string.Format(Tr("Delete {0}"), TargetSkinName),
+        OperationType.Duplicate => string.Format(Tr("Duplicate {0}"), TargetSkinName),
+        OperationType.Hide => string.Format(Tr("Hide {0}"), TargetSkinName),
+        OperationType.Unhide => string.Format(Tr("Unhide {0}"), TargetSkinName),
+        OperationType.Export => string.Format(Tr("Export {0}"), TargetSkinName),
+        _ => $"{Type} {TargetSkinName}",
+    };
 
     [JsonIgnore]
     public bool Started => _task != null;

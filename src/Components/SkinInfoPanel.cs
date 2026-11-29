@@ -81,13 +81,29 @@ public partial class SkinInfoPanel : PanelContainer
         OsuData.SkinRemoved -= OnSkinRemoved;
     }
 
+    public override void _Notification(int what)
+    {
+        base._Notification(what);
+
+        if (what == NotificationTranslationChanged && LastModifiedLabel != null && Skin != null)
+        {
+            LastModifiedLabel.Text = string.Format(Tr("Last modified: {0}"), (DateTime.Now - Skin.Directory.LastWriteTime).Humanise());
+            SkinCreditsLabel.Text = SkinCreditsContainer.Visible ? Tr("Credited skins:") : Tr("No credited skins.");
+        }
+    }
+
     private void SetValues()
     {
         SkinPreview.SetSkin(Skin);
         HitcircleIcon.SetSkin(Skin);
+        SkinNameLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+        SkinAuthorLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+        LastModifiedLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+        SkinCreditsLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+
         SkinNameLabel.Text = Skin.Name;
         SkinAuthorLabel.Text = Skin.SkinIni?.TryGetPropertyValue("General", "Author");
-        LastModifiedLabel.Text = $"Last modified: {(DateTime.Now - Skin.Directory.LastWriteTime).Humanise()}";
+        LastModifiedLabel.Text = string.Format(Tr("Last modified: {0}"), (DateTime.Now - Skin.Directory.LastWriteTime).Humanise());
         OpenInOsuButton.Disabled = Skin.Hidden;
         MenuHitPlayer.Stream = Skin.GetAudioStream("menuhit");
         InitialiseCreditsContainer();
@@ -209,10 +225,13 @@ public partial class SkinInfoPanel : PanelContainer
 
         if (!hasCredits)
         {
-            SkinCreditsLabel.Text = "No credited skins.";
+            SkinCreditsLabel.Text = Tr("No credited skins.");
             SkinCreditsContainer.Visible = false;
             return;
         }
+
+        SkinCreditsLabel.Text = Tr("Credited skins:");
+        SkinCreditsContainer.Visible = true;
 
         foreach (SkinComponent component in creditComponents.OrderByDescending(c => c.CreditPercentage).ThenBy(c => c.Skin.Name))
             SkinCreditsContainer.AddChild(component);

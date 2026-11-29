@@ -7,6 +7,7 @@ using System.Text;
 using OsuSkinMixer.Models;
 using OsuSkinMixer.src.Models.Osu;
 using OsuSkinMixer.Statics;
+using static OsuSkinMixer.Statics.Localisation;
 
 /// <summary>Base for classes that peform tasks based on a list of <see cref="SkinOption"/>. Provides abstract methods for populating tasks to be peformed on the relevant skin folders.</summary>
 public abstract class SkinMachine : IDisposable
@@ -117,7 +118,7 @@ public abstract class SkinMachine : IDisposable
 
     private void RunAllTasks()
     {
-        StatusChanged?.Invoke("Writing changes...");
+        StatusChanged?.Invoke(Tr("Writing changes..."));
         double progressInterval = (100.0 - Progress.Value) / _tasks.Count;
         foreach (Action task in _tasks)
         {
@@ -188,7 +189,7 @@ public abstract class SkinMachine : IDisposable
 
     protected void CopyOption(OsuSkin workingSkin, SkinOption option)
     {
-        StatusChanged?.Invoke($"Copying: {(option as SkinFileOption)?.IncludeFileName ?? option.Name}");
+        StatusChanged?.Invoke(string.Format(Tr("Copying: {0}"), option.Name));
         switch (option)
         {
             case SkinIniPropertyOption iniPropertyOption:

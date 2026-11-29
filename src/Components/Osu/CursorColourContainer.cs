@@ -55,13 +55,22 @@ public partial class CursorColourContainer : HBoxContainer
 		IgnoreCursormiddleButton = GetNode<Button>("%IgnoreCursormiddleButton");
 		SatThresholdSpinBox = GetNode<SpinBox>("%SatThresholdSpinBox");
 
-		EnableOverrideLabel.Text = $"Override colour for \"{Skin.Name}\"";
+		EnableOverrideLabel.AutoTranslateMode = AutoTranslateModeEnum.Disabled;
+		EnableOverrideLabel.Text = string.Format(Tr("Override colour for \"{0}\""), Skin.Name);
 		EnableOverrideButton.Pressed += OnEnableOverrideButtonPressed;
 		Icon.Pressed += OnIconPressed;
 		ChangeColourPopup.PopupOut += OnChangeColourPopupOut;
 		OptionsPopup.PopupOut += OnOptionsPopupOut;
 		ResetButton.Pressed += OnResetButtonPressed;
 		OptionsButton.Pressed += OnOptionsButtonPressed;
+	}
+
+	public override void _Notification(int what)
+	{
+		base._Notification(what);
+
+		if (what == NotificationTranslationChanged && EnableOverrideLabel != null && Skin != null)
+			EnableOverrideLabel.Text = string.Format(Tr("Override colour for \"{0}\""), Skin.Name);
 	}
 
 	private void OnEnableOverrideButtonPressed()

@@ -7,7 +7,7 @@ using OsuSkinMixer.Statics;
 
 public partial class SkinModifierModificationSelect : StackScene
 {
-    public override string Title => SkinsToModify.Count == 1 ? $"Modifying: {SkinsToModify[0].Name}" : $"Modifying {SkinsToModify.Count} skins";
+    public override string Title => SkinsToModify.Count == 1 ? string.Format(Tr("Modifying: {0}"), SkinsToModify[0].Name) : string.Format(Tr("Modifying {0} skins"), SkinsToModify.Count);
 
 
     private CancellationTokenSource CancellationTokenSource;

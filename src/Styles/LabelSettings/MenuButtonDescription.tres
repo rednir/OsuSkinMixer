@@ -3,6 +3,7 @@
 [ext_resource type="FontFile" uid="uid://3l483cto1kln" path="res://assets/Aller_Regular.ttf" id="1_2gsr7"]
 
 [resource]
+line_spacing = 1.0
 font = ExtResource("1_2gsr7")
 font_size = 13
 font_color = Color(0.87451, 0.854902, 0.870588, 0.686275)
